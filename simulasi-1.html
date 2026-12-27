@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi TOEFL ITP — Paket 1 (mini)</title>
+<style>
+:root{--ink:#16202a;--muted:#5b6b7a;--line:#d9e2ea;--accent:#0b6b5c;--bg:#f6f8fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:22px;margin:0 0 4px}
+h2{font-size:18px;margin:28px 0 6px}
+h3{font-size:16px;margin:18px 0 6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.small{color:var(--muted);font-size:14px}
+.pill{display:inline-block;background:#eaf4f1;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:#fff;padding:9px 14px}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button:disabled{opacity:.55;cursor:default}
+.q{padding:12px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:none}
+.qtext{margin-bottom:8px}
+label.opt{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}
+label.opt:hover{background:#f2f6f9}
+label.correct{background:#e6f4ea}
+label.wrong{background:#fdecea}
+.exp{margin:6px 0 0;padding:8px 10px;background:#f7f9fb;border-left:3px solid var(--line);font-size:14px;color:#34424f;display:none}
+.passage{white-space:pre-wrap;background:#fff;border-left:3px solid #cbd6e0;padding:10px 14px;border-radius:0 8px 8px 0}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+.passage-wrap{margin:12px 0 4px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+#result{display:none}
+.score{font-size:34px;font-weight:800}
+.bar{height:10px;background:#e8eef3;border-radius:6px;overflow:hidden;margin:6px 0 14px}
+.bar > i{display:block;height:100%;background:var(--accent)}
+audio{width:100%;margin-top:8px}
+.kbd{font-family:ui-monospace,Menlo,Consolas,monospace;background:#eef2f6;padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Simulasi TOEFL ITP — Paket 1 <span class="pill">mini</span></h1>
+    <p class="small">46 soal · Listening 13 · Structure 20 · Reading 13 · total waktu ±55 menit<br>
+    Skor yang dihasilkan <b>estimasi kasar</b> dari persentase benar, bukan skor resmi ETS.</p>
+    <p class="small">Target MA/PSTI: <b>ITP 450</b> (kira-kira 40% benar). Target aman: 480–500.</p>
+    <button class="primary" id="startBtn">Mulai</button>
+    <p class="small" id="hint" style="margin-top:10px">File audio <span class="kbd">listening-full.ogg</span> harus satu folder dengan file ini.</p>
+  </div>
+
+  <div id="test" style="display:none">
+    <h2>Section 1 — Listening Comprehension <span class="small">(13 soal · ±15 menit)</span></h2>
+    <div class="card">
+      <p class="small">Putar audio ini sekali. Setelah audio selesai, jawab 13 soal di bawahnya.</p>
+      <audio id="audio" controls preload="none" src="listening-full.ogg"></audio>
+      <p class="small" style="margin-top:8px">Sisa waktu: <span class="timer" id="t1">15:00</span></p>
+    </div>
+    <div class="card" id="sec1"></div>
+
+    <h2>Section 2 — Structure and Written Expression <span class="small">(20 soal · 15 menit)</span></h2>
+    <div class="card">
+      <p class="small">Sisa waktu: <span class="timer" id="t2">15:00</span></p>
+      <div id="sec2"></div>
+    </div>
+
+    <h2>Section 3 — Reading Comprehension <span class="small">(13 soal · 18 menit)</span></h2>
+    <div class="card">
+      <p class="small">Sisa waktu: <span class="timer" id="t3">18:00</span></p>
+      <div id="sec3"></div>
+    </div>
+
+    <div class="card">
+      <button class="primary" id="finish">Selesai &amp; lihat skor</button>
+      <span class="small" id="warn"></span>
+    </div>
+  </div>
+
+  <div id="result" class="card"></div>
+</div>
+
+<script>
+const listening = [
+  {n:1,q:"What is the woman waiting for?",o:["The sales figures","The manager's approval","A phone call","The report to be printed"],a:0,e:"Woman: \"I'm waiting for the sales figures.\""},
+  {n:2,q:"What will the man probably do?",o:["Order toner","Fix the printer himself","Call the supplier to complain","Borrow toner from another floor"],a:0,e:"Man: \"I'll order some this afternoon.\""},
+  {n:3,q:"What does the woman suggest?",o:["Taking a taxi","Leaving later to avoid traffic","Taking the train","Driving to the airport"],a:2,e:"Woman: \"At this hour? The train is much faster.\""},
+  {n:4,q:"What does the man imply?",o:["He does not believe her","He is surprised she heard so quickly","He was promoted by her department","He has not been promoted"],a:1,e:"\"News travels fast\" = he is surprised the news spread so quickly."},
+  {n:5,q:"What does the woman advise the man to do?",o:["Restart his computer","Log out and log back in","Contact the IT department","Change his password"],a:1,e:"Woman: \"Try logging out and then logging back in.\""},
+  {n:6,q:"What does the man suggest?",o:["Booking a larger room","Using the conference room on the third floor","Postponing the meeting","Reducing the number of attendees"],a:1,e:"Man: \"We could use the conference room on the third floor.\""},
+  {n:7,q:"What does the woman say about the budget?",o:["It has been approved","It has been rejected","The client wants to review it again","The client has not received it yet"],a:2,e:"Woman: \"Not yet. She wants to review it again.\""},
+  {n:8,q:"What does the man mean?",o:["He will attend the party","He prefers to finish his work first","He does not like parties","He has already finished the report"],a:1,e:"\"I'd rather finish this report first\" = he prefers working first."},
+  {n:9,q:"What is the man's problem?",o:["Two vendors did not send their price lists","Sarah missed the meeting","The report was rejected by the committee","The deadline is today"],a:0,e:"Man: \"...two vendors didn't submit their price lists.\""},
+  {n:10,q:"What does the man suggest?",o:["Choosing the cheapest vendor","Extending the deadline by a week","Cancelling the evaluation","Calling the vendors a third time"],a:1,e:"Man: \"...we should extend the deadline by a week instead of choosing based on incomplete data.\""},
+  {n:11,q:"What will they probably do next?",o:["Email the committee today","Meet the vendors","Postpone the meeting to Monday","Rewrite the report"],a:0,e:"Woman: \"Let's email the committee today so they know before Friday's meeting.\""},
+  {n:12,q:"What is the main weakness of a single daily backup?",o:["It is too expensive","Work done after the backup may be lost","It requires extra staff","It slows down the system"],a:1,e:"\"If a system fails in the afternoon, an entire day of work may be lost.\""},
+  {n:13,q:"What does the speaker recommend?",o:["Backing up once a week","Daily full backups only","Nightly full backup + incremental every four hours, and testing recovery","Storing backups offsite only"],a:2,e:"\"...combine a nightly full backup with incremental backups every four hours, and to test the recovery procedure at least twice a year.\""}
+];
+
+const structure = [
+  {n:1,q:"The committee ___ the report before the deadline.",o:["submit","submitted","submitting","to submit"],a:1,e:"Simple past needed: \"submitted\"."},
+  {n:2,q:"Neither the manager nor the employees ___ aware of the change.",o:["was","were","is","has been"],a:1,e:"With neither...nor, the verb agrees with the nearer subject (employees → were)."},
+  {n:3,q:"The new policy, ___ was announced last week, takes effect in January.",o:["that","which","who","what"],a:1,e:"Non-defining relative clause for a thing takes \"which\", not \"that\"."},
+  {n:4,q:"___ the weather was bad, the flight departed on time.",o:["Although","Because","Despite","However"],a:0,e:"Contrast clause before a subject+verb → \"Although\"."},
+  {n:5,q:"She is used to ___ under pressure.",o:["work","working","works","be worked"],a:1,e:"\"be used to\" + gerund."},
+  {n:6,q:"The report must ___ by Friday.",o:["submit","be submitted","submitting","submits"],a:1,e:"Passive after modal: must + be + past participle."},
+  {n:7,q:"It is important that every employee ___ the safety rules.",o:["follows","following","follow","to follow"],a:2,e:"Subjunctive after \"It is important that...\": base form \"follow\"."},
+  {n:8,q:"The number of applicants ___ increased significantly this year.",o:["have","has","having","to have"],a:1,e:"\"The number of\" takes a singular verb."},
+  {n:9,q:"He asked me ___ I had finished the assignment.",o:["that","what","whether","which"],a:2,e:"Reported yes/no question: \"whether\"."},
+  {n:10,q:"The data ___ collected over three months.",o:["was","were","is","has"],a:1,e:"\"Data\" plural in formal usage → were."},
+  {n:11,q:"___ finishing the training, participants receive a certificate.",o:["After","During","While","Since"],a:0,e:"\"After\" + gerund = after completing."},
+  {n:12,q:"The equipment is ___ expensive than we expected.",o:["more","most","much","very"],a:0,e:"Comparative with \"than\" → more."},
+  {n:13,q:"Hardly ___ the meeting started when the fire alarm rang.",o:["has","had","did","was"],a:1,e:"\"Hardly had ... when ...\" (past perfect inversion)."},
+  {n:14,q:"The manager insisted on ___ the contract reviewed.",o:["have","having","to have","has"],a:1,e:"\"insist on\" + gerund."},
+  {n:15,q:"If the shipment ___ yesterday, we would have received it today.",o:["arrived","arrives","had arrived","would arrive"],a:2,e:"Third conditional: had + past participle."},
+  {n:16,q:"Error identification: The company (A) have (B) decided to expand (C) its operations (D).",o:["(A) have","(B) decided","(C) to expand","(D) its operations"],a:0,e:"\"The company\" is singular → has decided."},
+  {n:17,q:"Error identification: She (A) suggested that (B) he (C) goes to the conference (D).",o:["(A) suggested","(B) that","(C) goes","(D) the conference"],a:2,e:"Subjunctive after \"suggest that\" → go."},
+  {n:18,q:"Error identification: The report (A) which (B) I submitted (C) it (D) was approved.",o:["(A) which","(B) I submitted","(C) it","(D) was approved"],a:3-1,e:"\"it\" is a repeated subject — should be omitted."},
+  {n:19,q:"Error identification: Each (A) of the participants (B) have received (C) a badge (D).",o:["(A) Each","(B) of the participants","(C) have received","(D) a badge"],a:2,e:"\"Each\" is singular → has received."},
+  {n:20,q:"Error identification: He has been working (A) in this department (B) since (C) five years (D).",o:["(A) has been working","(B) in this department","(C) since","(D) five years"],a:2,e:"Duration takes \"for\" → for five years."}
+];
+
+const reading = [
+  {passage:"P1", n:1, q:"What is the main idea of the passage?", o:["Shadow IT should be banned completely.","Shadow IT brings benefits but also risks, so a workable approval process is better than prohibition.","Shadow IT only affects small companies.","Shadow IT is mainly a way to reduce costs."], a:1, e:"The passage contrasts benefits and risks and argues against prohibition."},
+  {passage:"P1", n:2, q:"Why does shadow IT usually start?", o:["Because the IT department promotes weekly tools.","Because employees want to bypass their manager.","Because a team needs a quick solution to a small problem.","Because official software is always encrypted."], a:2, e:"\"It usually begins with a small need: a team adopts a free scheduling app because the official one is slow.\""},
+  {passage:"P1", n:3, q:"According to the passage, one risk of unapproved applications is that", o:["the data may not be backed up or encrypted.","they always cost more than approved tools.","they slow down the official system.","they cannot be used by more than one team."], a:0, e:"\"Data stored in unapproved applications may not be backed up or encrypted.\""},
+  {passage:"P1", n:4, q:"What do security teams say about prohibiting shadow IT?", o:["It is the most effective solution.","It requires new legislation.","It tends to push the use of such tools further underground.","It is cheaper than approving tools."], a:2, e:"\"Blocking every tool tends to push usage further underground.\""},
+  {passage:"P1", n:5, q:"What approach does the passage recommend?", o:["A simple approval route that gives employees a ‘yes or no’ answer quickly.","A yearly audit of all laptops.","A complete ban with disciplinary action.","Moving all work to the IT department."], a:0, e:"\"A more effective approach is to create a simple approval route...\""},
+  {passage:"P1", n:6, q:"The word “overlook” in the passage is closest in meaning to", o:["examine carefully","fail to notice","strongly recommend","repair quickly"], a:1, e:"\"Overlook\" here means fail to see or notice."},
+  {passage:"P2", n:7, q:"What is the passage mainly about?", o:["How to write a data protection policy.","Why compliance with data protection rules depends on ownership and data mapping, not only technology.","The penalties for data breaches in Indonesia.","Why agencies should stop using old systems."], a:1, e:"The passage argues compliance is mainly about ownership/mapping rather than an IT project."},
+  {passage:"P2", n:8, q:"According to the passage, what must organisations do after a data breach?", o:["Notify affected individuals within three days.","Publish the breach in a national newspaper.","Apply for a deadline extension.","Transfer all data to a new system."], a:0, e:"\"...notify affected individuals within three days of a data breach.\""},
+  {passage:"P2", n:9, q:"Why is compliance difficult for many public agencies?", o:["Their systems were designed before the rules existed.","They have no access to legal advice.","Their staff do not use computers.","The law applies only to companies."], a:0, e:"\"Many public agencies now handle data in systems that were designed before these rules existed.\""},
+  {passage:"P2", n:10, q:"What common mistake does the passage mention?", o:["Hiring too many consultants.","Treating compliance as purely an IT project.","Writing the policy too late.","Collecting less data than needed."], a:1, e:"\"A common mistake is to treat compliance as an IT project.\""},
+  {passage:"P2", n:11, q:"According to the passage, most failures come from", o:["weak passwords.","unclear ownership of data.","outdated hardware.","insufficient budget."], a:1, e:"\"...most failures come from unclear ownership...\""},
+  {passage:"P2", n:12, q:"What do agencies that succeed usually do first?", o:["Buy new security software.","Write a new policy.","Make an inventory of data collections.","Train all staff in encryption."], a:2, e:"\"Agencies that succeed usually begin with an inventory of data collections...\""},
+  {passage:"P2", n:13, q:"The word “predate” is closest in meaning to", o:["exist before","depend on","predict","improve"], a:0, e:"\"predate\" = exist earlier than something."}
+];
+
+const P1 = `Shadow IT refers to hardware, software, or services that employees use for work without the approval of the information technology department. It usually begins with a small need: a team adopts a free scheduling app because the official one is slow. The practice offers real benefits, including faster adoption and greater flexibility. However, it also creates risks that are easy to overlook. Data stored in unapproved applications may not be backed up or encrypted, and when an employee leaves, the team may lose access to records that nobody else knew existed. Security teams therefore argue that the answer is not prohibition. Blocking every tool tends to push usage further underground. A more effective approach is to create a simple approval route, so that employees can request a service and learn about the risks within days rather than months.`;
+
+const P2 = `Indonesia’s Personal Data Protection Law requires organisations to limit the collection of personal data to what is necessary and to notify affected individuals within three days of a data breach. Many public agencies now handle data in systems that were designed before these rules existed. As a result, compliance is often less a question of writing a new policy than of mapping where data actually lives. A common mistake is to treat compliance as an IT project. In practice, most failures come from unclear ownership: no single unit can say who may approve access to a particular dataset. Agencies that succeed usually begin with an inventory of data collections, assign a data owner for each, and only then invest in technical controls.`;
+
+let answers = {L:{},S:{},R:{}};
+let timersStarted = false;
+
+function render(sectionName, arr, keyPrefix, containerId, withPassage){
+  const el = document.getElementById(containerId);
+  let html = '';
+  let lastP = null;
+  arr.forEach((item) => {
+    if (withPassage && item.passage && item.passage !== lastP) {
+      lastP = item.passage;
+      html += `<div class="passage-wrap"><h3>Passage ${item.passage === 'P1' ? '1' : '2'}</h3><div class="passage">${(item.passage==='P1'?P1:P2)}</div></div>`;
+    }
+    const opts = item.o.map((t,i)=>`<label class="opt" data-q="${item.n}" data-i="${i}"><input type="radio" name="${keyPrefix}${item.n}" value="${i}"> ${String.fromCharCode(65+i)}. ${t}</label>`).join('');
+    html += `<div class="q" id="${keyPrefix}q${item.n}"><div class="qtext"><b>${item.n}.</b> ${item.q}</div>${opts}<div class="exp" id="e_${keyPrefix}${item.n}"><b>Jawaban: ${String.fromCharCode(65+item.a)}.</b> ${item.e}</div></div>`;
+  });
+  el.innerHTML = html;
+}
+
+function collect(){
+  document.querySelectorAll('input[type=radio]:checked').forEach(r=>{
+    const name = r.name; const val = +r.value;
+    const sect = name[0]; const num = +name.slice(1);
+    answers[sect][num] = val;
+  });
+}
+function startTimer(elId, minutes){
+  let sec = minutes*60; const el = document.getElementById(elId);
+  const t = setInterval(()=>{
+    sec--; const m=Math.floor(sec/60), s=sec%60;
+    el.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    if(sec<=0){ clearInterval(t); el.textContent='00:00'; }
+  },1000);
+}
+document.getElementById('startBtn').onclick = () => {
+  document.getElementById('startBtn').disabled = true;
+  document.getElementById('test').style.display = 'block';
+  render('L', listening, 'L', 'sec1', false);
+  render('S', structure, 'S', 'sec2', false);
+  render('R', reading, 'R', 'sec3', true);
+  if(!timersStarted){
+    timersStarted = true;
+    startTimer('t1', 15); startTimer('t2', 15); startTimer('t3', 18);
+  }
+  window.scrollTo({top:0, behavior:'smooth'});
+};
+
+document.getElementById('finish').onclick = () => {
+  collect();
+  const scoreSection = (arr, map) => {
+    let c = 0;
+    arr.forEach(item=>{
+      const picked = map[item.n];
+      const wrap = document.getElementById('Sq'+item.n); // not used
+      const exp = document.getElementById('e_'+(arr===listening?'L':arr===structure?'S':'R')+item.n);
+      exp.style.display='block';
+      const labels = document.querySelectorAll(`input[name="${(arr===listening?'L':arr===structure?'S':'R')}${item.n}"]`);
+      labels.forEach(inp=>{
+        const lab = inp.closest('label');
+        if(+inp.value === item.a) lab.classList.add('correct');
+        if(picked!==undefined && +inp.value===picked && picked!==item.a) lab.classList.add('wrong');
+      });
+      if(picked === item.a) c++;
+    });
+    return c;
+  };
+  const cL = scoreSection(listening, answers.L);
+  const cS = scoreSection(structure, answers.S);
+  const cR = scoreSection(reading, answers.R);
+  const pct = (x, n) => x/n;
+  const scaled = (x,n) => Math.round(31 + 37*pct(x,n));
+  const sL = scaled(cL,13), sS = scaled(cS,20), sR = scaled(cR,13);
+  const total = Math.min(677, Math.round((sL+sS+sR)*10/3));
+  const pctAll = Math.round(100*(cL+cS+cR)/46);
+  const res = document.getElementById('result');
+  res.style.display='block';
+  const verdict = total>=450
+    ? `<p><b style="color:#0b6b5c">Di atas target 450.</b> Pertahankan; target aman 480.</p>`
+    : `<p><b style="color:#b3261e">Masih di bawah 450.</b> Fokus ke structure &amp; listening dulu sebelum tes resmi.</p>`;
+  res.innerHTML = `
+    <h2 style="margin-top:0">Hasil</h2>
+    <div class="score">${total} <span class="small">estimasi ITP (skala 310–677)</span></div>
+    <div class="bar"><i style="width:${Math.min(100, total/677*100)}%"></i></div>
+    <p class="small">Benar: Listening ${cL}/13 · Structure ${cS}/20 · Reading ${cR}/13 — total ${cL+cS+cR}/46 (${pctAll}%)</p>
+    <p class="small">Skor per section (estimasi): L ${sL} · S ${sS} · R ${sR}. Konversi resmi ETS beda tipis; anggap ±30.</p>
+    ${verdict}
+    <p class="small">Jawaban benar &amp; pembahasan sudah ditandai di tiap soal di atas (hijau = benar, merah = pilihanmu yang salah).</p>
+  `;
+  document.getElementById('finish').disabled = true;
+  res.scrollIntoView({behavior:'smooth'});
+};
+</script>
+</body>
+</html>
