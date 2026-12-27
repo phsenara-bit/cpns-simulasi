@@ -1,0 +1,1173 @@
+{
+ "groups": [
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Do you have the lab report from Tuesday?"
+    ],
+    [
+     "W",
+     "It's on your desk. I put it there an hour ago."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "q": "What does the woman mean?",
+     "o": [
+      "She has already turned in the report.",
+      "She lost the report.",
+      "She needs the man's notes.",
+      "She has not finished the report."
+     ],
+     "a": 0,
+     "e": "Wanita bilang laporannya sudah dia taruh di meja si pria sejam lalu, artinya sudah selesai dan diserahkan."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "The library closes at six tonight, doesn't it?"
+    ],
+    [
+     "M",
+     "Actually, during exams it stays open until nine."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 2,
+     "q": "What does the man tell the woman?",
+     "o": [
+      "The library is closed tonight.",
+      "The library stays open later than usual.",
+      "The exam has been moved.",
+      "The library opens at nine in the morning."
+     ],
+     "a": 1,
+     "e": "\"Stays open until nine\" saat ujian berarti tutupnya lebih malam dari biasanya (jam enam)."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "I can't make it to the study group tonight."
+    ],
+    [
+     "W",
+     "That's too bad. We're going over the chapters you missed."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 3,
+     "q": "Why does the woman say this?",
+     "o": [
+      "The group is meeting at her house.",
+      "She is annoyed that the man is late.",
+      "She wants the man to lead the group.",
+      "The man will miss a review of material he needs."
+     ],
+     "a": 3,
+     "e": "Grup akan membahas bab yang dia lewatkan, jadi dia rugi kalau tidak datang."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "Are you driving to the conference downtown?"
+    ],
+    [
+     "M",
+     "With that parking situation? Not a chance."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 4,
+     "q": "What does the man mean?",
+     "o": [
+      "He will not drive downtown.",
+      "He has already parked downtown.",
+      "He does not know where the conference is.",
+      "He will arrive early to find parking."
+     ],
+     "a": 0,
+     "e": "\"Not a chance\" menolak ide menyetir karena parkirnya sulit."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "The coffee machine on this floor is broken again."
+    ],
+    [
+     "W",
+     "Third time this month. I'm writing to the building manager today."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 5,
+     "q": "What will the woman probably do?",
+     "o": [
+      "Complain to the building manager.",
+      "Repair the machine herself.",
+      "Buy a new coffee machine.",
+      "Use the machine on another floor."
+     ],
+     "a": 0,
+     "e": "Dia bilang akan menulis surat ke building manager, yaitu mengeluh."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "Did you finish the assignment for Professor Lang?"
+    ],
+    [
+     "M",
+     "I'm still working on the second part."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "q": "What does the man say about the assignment?",
+     "o": [
+      "He has completed only the first part.",
+      "He does not understand it.",
+      "He has finished all of it.",
+      "He has not started it."
+     ],
+     "a": 0,
+     "e": "Dia masih mengerjakan bagian kedua, berarti bagian pertama sudah selesai."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "The seminar starts at eight, right?"
+    ],
+    [
+     "W",
+     "It's been moved to nine-thirty."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 7,
+     "q": "What does the woman tell the man?",
+     "o": [
+      "The seminar is in a different room.",
+      "The seminar starts earlier than he thinks.",
+      "The seminar starts later than he thinks.",
+      "The seminar has been cancelled."
+     ],
+     "a": 2,
+     "e": "Dari jam delapan jadi sembilan tiga puluh, jadi lebih lambat."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "I heard the department is hiring a new teaching assistant."
+    ],
+    [
+     "M",
+     "I sent in my application last week."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 8,
+     "q": "What does the man mean?",
+     "o": [
+      "He has already applied for the position.",
+      "He did not know about the position.",
+      "He does not want the position.",
+      "He is hiring a teaching assistant."
+     ],
+     "a": 0,
+     "e": "Dia sudah mengirim lamaran minggu lalu."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Could you proofread my abstract before I submit it?"
+    ],
+    [
+     "W",
+     "Sure, though I'm not a biologist. I might miss the technical terms."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 9,
+     "q": "What does the woman imply?",
+     "o": [
+      "She can check the language but not the science.",
+      "She thinks the abstract is too long.",
+      "She has already read the abstract.",
+      "She is too busy to help."
+     ],
+     "a": 0,
+     "e": "Dia bisa proofread bahasanya, tapi bukan ahli biologi jadi istilah teknis bisa terlewat."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "You look exhausted."
+    ],
+    [
+     "M",
+     "I was up until two finishing that term paper."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 10,
+     "q": "What does the man mean?",
+     "o": [
+      "He stayed up late to finish a paper.",
+      "He woke up at two in the morning.",
+      "He could not sleep because of noise.",
+      "He has just finished an exam."
+     ],
+     "a": 0,
+     "e": "\"Up until two\" berarti dia begadang sampai jam dua menyelesaikan makalah."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Let's get lunch before the lecture."
+    ],
+    [
+     "W",
+     "There's no time. It starts in ten minutes."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 11,
+     "q": "What does the woman mean?",
+     "o": [
+      "They do not have time to eat before the lecture.",
+      "They should eat quickly.",
+      "The lecture is cancelled.",
+      "She has already eaten."
+     ],
+     "a": 0,
+     "e": "Kuliah mulai sepuluh menit lagi, jadi tidak cukup waktu untuk makan."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "How was the field trip to the wetland?"
+    ],
+    [
+     "M",
+     "We got rained out after about an hour."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 12,
+     "q": "What does the man mean?",
+     "o": [
+      "The trip was cancelled in advance.",
+      "The trip was cut short by bad weather.",
+      "The wetland was closed for repairs.",
+      "He forgot to bring a raincoat."
+     ],
+     "a": 1,
+     "e": "\"Got rained out\" = kegiatan terpaksa berhenti karena hujan."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Is the photocopier working now?"
+    ],
+    [
+     "W",
+     "Maintenance fixed it this morning, but the paper tray is empty."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 13,
+     "q": "What does the woman say about the photocopier?",
+     "o": [
+      "It is being repaired right now.",
+      "It works, but there is no paper in it.",
+      "It has been moved to another room.",
+      "It is out of order."
+     ],
+     "a": 1,
+     "e": "Mesin sudah diperbaiki, hanya tray kertasnya kosong."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "I thought you were going to the career fair."
+    ],
+    [
+     "M",
+     "I was, but my shift at the bookstore got changed."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 14,
+     "q": "What does the man mean?",
+     "o": [
+      "He left the fair early.",
+      "He had to work instead.",
+      "He did not know about the fair.",
+      "He is looking for a new job."
+     ],
+     "a": 1,
+     "e": "Jadwal shift-nya di toko buku berubah, jadi dia harus bekerja."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Do you mind if I open the window?"
+    ],
+    [
+     "W",
+     "Please do. It's stuffy in here."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 15,
+     "q": "What does the woman mean?",
+     "o": [
+      "She cannot reach the window.",
+      "She thinks the room is too cold.",
+      "She would rather keep it closed.",
+      "She wants the window opened."
+     ],
+     "a": 3,
+     "e": "\"Please do\" plus alasan pengap = dia setuju bahkan menginginkan jendela dibuka."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "Professor Ito's office hours are on Thursdays, aren't they?"
+    ],
+    [
+     "M",
+     "They were, but she's on leave this term."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 16,
+     "q": "What does the man mean?",
+     "o": [
+      "The professor will return next week.",
+      "The professor is not available this term.",
+      "The professor has changed her office.",
+      "The professor only meets students on Thursdays."
+     ],
+     "a": 1,
+     "e": "Dia sedang cuti semester ini, jadi tidak bisa ditemui."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "I'm thinking of dropping the statistics course."
+    ],
+    [
+     "W",
+     "Before you do, talk to the advisor. The refund deadline is Friday."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 17,
+     "q": "What does the woman suggest?",
+     "o": [
+      "Taking the course next year.",
+      "Paying the tuition again.",
+      "Speaking with the advisor first.",
+      "Dropping the course immediately."
+     ],
+     "a": 2,
+     "e": "Dia menyarankan bicara ke advisor dulu sebelum drop, karena ada tenggat refund."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "Did the shipment of microscopes arrive?"
+    ],
+    [
+     "M",
+     "It's held up in customs, apparently."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 18,
+     "q": "What does the man say about the shipment?",
+     "o": [
+      "It arrived this morning.",
+      "It has been delayed.",
+      "It was sent back to the supplier.",
+      "It was smaller than expected."
+     ],
+     "a": 1,
+     "e": "\"Held up in customs\" = tertahan di bea cukai, jadi terlambat."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "You're taking the train to Bandung?"
+    ],
+    [
+     "W",
+     "Flying would be quicker, but the fare tripled this week."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 19,
+     "q": "Why is the woman taking the train?",
+     "o": [
+      "She is afraid of flying.",
+      "The plane was fully booked.",
+      "The train is cheaper.",
+      "The train is faster."
+     ],
+     "a": 2,
+     "e": "Tiket pesawat naik tiga kali lipat, jadi dia pilih kereta karena biaya."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "Could I borrow your notes from Wednesday's lecture?"
+    ],
+    [
+     "M",
+     "I'd lend them, but I left them in the lab."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 20,
+     "q": "What does the man mean?",
+     "o": [
+      "He does not have his notes with him.",
+      "He missed Wednesday's lecture.",
+      "He does not take notes.",
+      "He has already lent them to someone else."
+     ],
+     "a": 0,
+     "e": "Catatannya tertinggal di lab, jadi tidak bisa dipinjam sekarang."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "The scholarship deadline is next Monday."
+    ],
+    [
+     "W",
+     "Then I'd better start drafting the essay tonight."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 21,
+     "q": "What will the woman probably do?",
+     "o": [
+      "Submit the essay tonight.",
+      "Apply for a different scholarship.",
+      "Ask for an extension.",
+      "Begin working on the essay soon."
+     ],
+     "a": 3,
+     "e": "Dia akan mulai menyusun esai malam ini, artinya segera mulai."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "I can't find the journal article you mentioned."
+    ],
+    [
+     "M",
+     "Try the online database. The library subscribes to that journal."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 22,
+     "q": "What does the man suggest?",
+     "o": [
+      "Using a different article.",
+      "Asking the librarian to order the journal.",
+      "Searching an online database.",
+      "Buying the article online."
+     ],
+     "a": 2,
+     "e": "Dia menyarankan mencari di database online karena perpustakaan berlangganan jurnal itu."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Has the department approved your research proposal?"
+    ],
+    [
+     "W",
+     "They asked for a revised budget."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 23,
+     "q": "What does the woman mean?",
+     "o": [
+      "The proposal has been approved.",
+      "The budget is higher than expected.",
+      "The proposal was rejected.",
+      "Changes are needed before it is approved."
+     ],
+     "a": 3,
+     "e": "Diminta revisi anggaran, jadi belum disetujui dan perlu diubah dulu."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "How did your presentation go?"
+    ],
+    [
+     "M",
+     "Better than I expected. The panel even laughed at my opening joke."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 24,
+     "q": "What does the man mean?",
+     "o": [
+      "He was nervous about the questions.",
+      "The presentation went well.",
+      "He forgot his opening remarks.",
+      "The panel criticized his presentation."
+     ],
+     "a": 1,
+     "e": "Lebih baik dari perkiraan dan panel tertawa, jadi presentasinya lancar."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Should we rent a projector for the workshop?"
+    ],
+    [
+     "W",
+     "The room already has one. Save your money."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 25,
+     "q": "What does the woman mean?",
+     "o": [
+      "The workshop has been cancelled.",
+      "They do not need to rent a projector.",
+      "The projector in the room is broken.",
+      "They should rent two projectors."
+     ],
+     "a": 1,
+     "e": "Ruangan sudah punya proyektor, jadi tidak perlu sewa."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "I heard you're moving off campus."
+    ],
+    [
+     "M",
+     "Only if I can find something closer to the lab."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 26,
+     "q": "What does the man mean?",
+     "o": [
+      "He has already moved.",
+      "He plans to leave the lab.",
+      "He will move only if he finds a place near the lab.",
+      "He is looking for a roommate."
+     ],
+     "a": 2,
+     "e": "\"Only if\" = syarat: hanya pindah kalau dapat tempat dekat lab."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "This line at the registrar's office is ridiculous."
+    ],
+    [
+     "W",
+     "You can do the whole thing online now, you know."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 27,
+     "q": "What does the woman imply?",
+     "o": [
+      "The office is closed today.",
+      "The line will move faster soon.",
+      "He could avoid waiting in line.",
+      "She has been waiting for an hour."
+     ],
+     "a": 2,
+     "e": "Urusan itu bisa dilakukan online, jadi dia tidak perlu ikut antre."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "The experiment didn't give us the results we expected."
+    ],
+    [
+     "M",
+     "That's normal. The first trial rarely does."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 28,
+     "q": "What does the man mean?",
+     "o": [
+      "Unexpected first results are not unusual.",
+      "The results were better than expected.",
+      "The equipment was set up incorrectly.",
+      "The experiment should be repeated."
+     ],
+     "a": 0,
+     "e": "Menurutnya wajar kalau percobaan pertama tidak sesuai harapan."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "M",
+     "Are you going to the lecture on climate policy?"
+    ],
+    [
+     "W",
+     "I'd like to, but I teach at that hour."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 29,
+     "q": "What does the woman mean?",
+     "o": [
+      "She cannot attend because of work.",
+      "She will attend if the time changes.",
+      "She has already heard the lecture.",
+      "She disagrees with the speaker."
+     ],
+     "a": 0,
+     "e": "Dia mengajar di jam itu, jadi tidak bisa datang."
+    }
+   ]
+  },
+  {
+   "part": "A",
+   "lines": [
+    [
+     "W",
+     "The printer in the reading room has been jammed since this morning."
+    ],
+    [
+     "M",
+     "Then use the one in the hallway. It's the same model."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 30,
+     "q": "What does the man suggest?",
+     "o": [
+      "Fixing the jammed printer.",
+      "Calling a repair service.",
+      "Printing the documents later.",
+      "Using a different printer."
+     ],
+     "a": 3,
+     "e": "Dia menyarankan memakai printer di koridor yang modelnya sama."
+    }
+   ]
+  },
+  {
+   "part": "B",
+   "lines": [
+    [
+     "W",
+     "Come in, Aldi. You wanted to talk about your schedule."
+    ],
+    [
+     "M",
+     "Yes. The genetics course I need meets at the same time as my statistics lab."
+    ],
+    [
+     "W",
+     "That is a problem. Statistics is a prerequisite for research methods next fall."
+    ],
+    [
+     "M",
+     "Could I take statistics in the summer session instead?"
+    ],
+    [
+     "W",
+     "You could, but the summer session is compressed into eight weeks. Students who also work tend to struggle."
+    ],
+    [
+     "M",
+     "I would have to cut my hours at the lab, then."
+    ],
+    [
+     "W",
+     "That is one option. The other is postponing genetics until spring. It is offered every semester, statistics is not."
+    ],
+    [
+     "M",
+     "Then statistics in the fall probably makes more sense."
+    ],
+    [
+     "W",
+     "I agree. Let us keep genetics for spring and protect your research position."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 31,
+     "q": "What is the student's problem?",
+     "o": [
+      "Two required courses meet at the same time.",
+      "He failed the statistics lab.",
+      "He cannot find the genetics classroom.",
+      "His research position was cancelled."
+     ],
+     "a": 0,
+     "e": "Kelas genetika yang dia butuhkan bentrok dengan lab statistik."
+    },
+    {
+     "n": 32,
+     "q": "Why does the adviser mention the summer session?",
+     "o": [
+      "To note that it has been cancelled.",
+      "To say it is cheaper than the fall.",
+      "To explain that it is too intensive for students who work.",
+      "To recommend it strongly."
+     ],
+     "a": 2,
+     "e": "Summer session hanya delapan minggu, berat bagi yang bekerja."
+    },
+    {
+     "n": 33,
+     "q": "What does the adviser say about the genetics course?",
+     "o": [
+      "It is offered every semester.",
+      "It is only offered in summer.",
+      "It requires a research position.",
+      "It has been discontinued."
+     ],
+     "a": 0,
+     "e": "Genetika dibuka tiap semester, sedangkan statistik tidak."
+    },
+    {
+     "n": 34,
+     "q": "What do the speakers decide to do?",
+     "o": [
+      "Take statistics in the fall and genetics in the spring.",
+      "Drop the research position.",
+      "Take both courses in the summer.",
+      "Postpone statistics until next year."
+     ],
+     "a": 0,
+     "e": "Kesepakatan akhir: statistik diambil semester depan, genetika ditunda ke spring."
+    }
+   ]
+  },
+  {
+   "part": "B",
+   "lines": [
+    [
+     "W",
+     "Did you see the notice in the lobby? The landlord is raising the rent in June."
+    ],
+    [
+     "M",
+     "By how much?"
+    ],
+    [
+     "W",
+     "Fifty dollars a month, each of us."
+    ],
+    [
+     "M",
+     "That is steep for a place with one window and a radiator that clanks all night."
+    ],
+    [
+     "W",
+     "I know. I looked at a two-bedroom on Elm Street yesterday. Same rent we pay now, but it is a fifteen-minute walk to campus instead of five."
+    ],
+    [
+     "M",
+     "Fifteen minutes is not terrible. But moving in the middle of the semester ..."
+    ],
+    [
+     "W",
+     "The lease starts in April, so we would have a month to move things gradually."
+    ],
+    [
+     "M",
+     "Let us look at it together this weekend before we tell him anything."
+    ],
+    [
+     "W",
+     "Good idea. If we both like it, we can give notice on Monday."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 35,
+     "q": "What are the speakers mainly discussing?",
+     "o": [
+      "A notice about a lost room key.",
+      "The cost of campus parking.",
+      "A broken radiator in their building.",
+      "A rent increase and a possible new apartment."
+     ],
+     "a": 3,
+     "e": "Topiknya kenaikan sewa dan kemungkinan pindah ke apartemen baru."
+    },
+    {
+     "n": 36,
+     "q": "What does the man imply about their current apartment?",
+     "o": [
+      "It is too far from campus.",
+      "It is worth the higher rent.",
+      "It is not worth paying more for.",
+      "It has recently been renovated."
+     ],
+     "a": 2,
+     "e": "Dia menyebut kekurangan apartemen sekarang, jadi tidak layak dinaikkan sewanya."
+    },
+    {
+     "n": 37,
+     "q": "What does the woman say about the Elm Street apartment?",
+     "o": [
+      "It is smaller than their current place.",
+      "It costs more than their current place.",
+      "It costs the same but is farther from campus.",
+      "It is already rented."
+     ],
+     "a": 2,
+     "e": "Sewanya sama, tapi jalan kaki lima belas menit bukan lima menit."
+    },
+    {
+     "n": 38,
+     "q": "What will the speakers probably do next?",
+     "o": [
+      "Sign a new lease for their current apartment.",
+      "Ask a friend to join them.",
+      "Visit the Elm Street apartment together.",
+      "Give notice to the landlord immediately."
+     ],
+     "a": 2,
+     "e": "Mereka akan melihat apartemen itu bersama akhir pekan ini."
+    }
+   ]
+  },
+  {
+   "part": "C",
+   "lines": [
+    [
+     "N",
+     "Today I want to correct a common misunderstanding about coral reefs. It is tempting to think of a reef as a rock formation that happens to be colourful. In fact, a reef is built by animals, and the colour comes from microscopic algae that live inside the coral tissue. The coral provides shelter and nutrients; the algae supply most of the coral's food through photosynthesis. That partnership breaks down when the water becomes too warm. The coral expels the algae, the colour disappears, and we call this bleaching. Bleached coral is not dead yet. If the water cools within a few weeks, the algae can return. But if the heat lasts, the coral starves. And here is the part that surprises students: recovery is slow. A reef that took centuries to build can lose its structure within a decade after repeated bleaching events."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 39,
+     "q": "What is the main topic of the talk?",
+     "o": [
+      "The effect of tourism on fishing.",
+      "The geology of tropical islands.",
+      "How coral reefs are formed and why they lose colour.",
+      "How to grow algae in a laboratory."
+     ],
+     "a": 2,
+     "e": "Pembicara menjelaskan asal terumbu dan proses pemutihan (bleaching)."
+    },
+    {
+     "n": 40,
+     "q": "According to the speaker, what causes the colour to disappear?",
+     "o": [
+      "The coral growing too quickly.",
+      "Sand carried by ocean currents.",
+      "Too many fish feeding on the coral.",
+      "The coral expelling the algae inside it."
+     ],
+     "a": 3,
+     "e": "Karang mengeluarkan alga simbiotik, warnanya hilang."
+    },
+    {
+     "n": 41,
+     "q": "Why does the speaker mention photosynthesis?",
+     "o": [
+      "To introduce a method of measuring water temperature.",
+      "To describe how coral builds rock.",
+      "To show why reefs are found in shallow water only.",
+      "To explain how the algae feed the coral."
+     ],
+     "a": 3,
+     "e": "Fotosintesis adalah cara alga menyuplai makanan ke karang."
+    },
+    {
+     "n": 42,
+     "q": "What does the speaker suggest about reef recovery?",
+     "o": [
+      "It happens within a few weeks.",
+      "It is slower than the damage caused by repeated bleaching.",
+      "It depends entirely on tourism.",
+      "It cannot happen at all once bleaching starts."
+     ],
+     "a": 1,
+     "e": "Terumbu butuh ratusan tahun terbentuk tapi bisa rusak dalam satu dekade."
+    }
+   ]
+  },
+  {
+   "part": "C",
+   "lines": [
+    [
+     "N",
+     "In the eighteen twenties, moving goods from the Great Lakes to New York was painfully slow. Freight went by wagon to Lake Erie, then overland again, and the cost of moving a ton of flour west of the Appalachians could double its price by the time it reached the coast. The state of New York decided to build a canal across the middle of the state, linking the Hudson River with Lake Erie. Critics called the plan foolish, because no canal of that length had ever been attempted and the federal government refused to pay for it. New York borrowed the money itself. When the canal opened in eighteen twenty-five, freight costs fell by more than ninety percent. Within a decade, the towns along its route had grown into cities, and New York harbour overtook every other American port in volume."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 43,
+     "q": "What is the talk mainly about?",
+     "o": [
+      "The construction of the Hudson River bridges.",
+      "Early railroad engineering in New York.",
+      "The economic impact of a nineteenth-century canal.",
+      "Farming methods west of the Appalachians."
+     ],
+     "a": 2,
+     "e": "Fokusnya dampak ekonomi Kanal Erie pada abad ke-19."
+    },
+    {
+     "n": 44,
+     "q": "What problem did New York face before the canal?",
+     "o": [
+      "The federal government taxed the port heavily.",
+      "Moving goods was expensive and slow.",
+      "There were not enough farmers in the state.",
+      "Lake Erie was too shallow for boats."
+     ],
+     "a": 1,
+     "e": "Biaya angkut mahal dan lambat sebelum kanal dibangun."
+    },
+    {
+     "n": 45,
+     "q": "Why did critics oppose the project?",
+     "o": [
+      "They thought the canal would flood farmland.",
+      "They wanted the canal built in another state.",
+      "They thought railroads were cheaper.",
+      "They believed it was too ambitious and expensive."
+     ],
+     "a": 3,
+     "e": "Kritikus menilai rencananya terlalu ambisius dan mahal."
+    },
+    {
+     "n": 46,
+     "q": "What happened after the canal opened?",
+     "o": [
+      "New York harbour lost business to Boston.",
+      "Freight costs dropped sharply and towns grew.",
+      "The federal government repaid New York.",
+      "Traffic shifted to the railroads."
+     ],
+     "a": 1,
+     "e": "Biaya angkut turun lebih dari 90 persen dan kota-kota di jalurnya tumbuh."
+    }
+   ]
+  },
+  {
+   "part": "C",
+   "lines": [
+    [
+     "N",
+     "Students often ask me the best way to prepare for an exam, and they expect to hear about willpower. The research says something less flattering. In one well-known experiment, two groups studied the same material for the same total number of hours. The first group read it four times in one evening. The second read it once, then again two days later, then once more a week later. Immediately after studying, the first group felt more confident and scored slightly higher on a short quiz. Two weeks later, the second group remembered about sixty percent more. Psychologists call this the spacing effect, and it has been reproduced hundreds of times. What makes it difficult to accept is that spacing feels worse while you are doing it: the material seems harder to recall, which students read as a sign that they are learning less. In fact, that difficulty is the mechanism."
+    ]
+   ],
+   "questions": [
+    {
+     "n": 47,
+     "q": "What is the talk mainly about?",
+     "o": [
+      "Why distributed practice produces better long-term memory.",
+      "The effect of sleep on exam performance.",
+      "How to build confidence before an exam.",
+      "How to read faster."
+     ],
+     "a": 0,
+     "e": "Topiknya spacing effect: belajar terdistribusi lebih efektif jangka panjang."
+    },
+    {
+     "n": 48,
+     "q": "What did the experiment compare?",
+     "o": [
+      "Students who read quickly and slowly.",
+      "Two different textbooks.",
+      "Two groups with different amounts of sleep.",
+      "Two methods of studying the same material."
+     ],
+     "a": 3,
+     "e": "Membandingkan dua cara belajar dengan total waktu sama."
+    },
+    {
+     "n": 49,
+     "q": "What happened two weeks after the experiment?",
+     "o": [
+      "Both groups remembered the same amount.",
+      "The spaced group remembered much more.",
+      "Neither group remembered the material.",
+      "The first group remembered more."
+     ],
+     "a": 1,
+     "e": "Kelompok yang belajarnya diulang berselang ingat sekitar 60 persen lebih banyak."
+    },
+    {
+     "n": 50,
+     "q": "Why do students often prefer the less effective method?",
+     "o": [
+      "It is recommended by most textbooks.",
+      "It takes less total time.",
+      "It requires no note-taking.",
+      "It feels easier while they are studying."
+     ],
+     "a": 3,
+     "e": "Metode itu terasa lebih mudah saat belajar, padahal hasilnya lebih buruk."
+    }
+   ]
+  }
+ ]
+}

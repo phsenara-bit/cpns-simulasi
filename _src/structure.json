@@ -1,0 +1,522 @@
+[
+ {
+  "n": 1,
+  "type": "completion",
+  "q": "The collection of fossilized pollen grains recovered from the lake bed ___ that the region was once covered by grassland.",
+  "o": [
+   "suggest",
+   "suggests",
+   "suggesting",
+   "to suggest"
+  ],
+  "a": 1,
+  "e": "Subjeknya 'the collection' (tunggal), jadi kata kerja harus 'suggests' meskipun ada frasa panjang di antaranya."
+ },
+ {
+  "n": 2,
+  "type": "completion",
+  "q": "By the time the second expedition reached the valley, the earlier team ___ a rough map of the northern ridge.",
+  "o": [
+   "has drawn",
+   "had already drawn",
+   "was drawn",
+   "drawing"
+  ],
+  "a": 1,
+  "e": "'By the time' + simple past menuntut past perfect untuk kejadian yang lebih dulu: 'had already drawn'."
+ },
+ {
+  "n": 3,
+  "type": "completion",
+  "q": "The artifacts ___ in the upper layer of the site are believed to date from the eighth century.",
+  "o": [
+   "discovering",
+   "discovered",
+   "discover",
+   "were discovered"
+  ],
+  "a": 1,
+  "e": "Partisip pasif 'discovered' meringkas klausa relatif 'which were discovered'."
+ },
+ {
+  "n": 4,
+  "type": "completion",
+  "q": "Not until the 1920s ___ anthropologists able to record ceremonies without disturbing the participants.",
+  "o": [
+   "were",
+   "was",
+   "did",
+   "have"
+  ],
+  "a": 0,
+  "e": "Setelah 'Not until' di awal kalimat, auxiliary mendahului subjek: 'were anthropologists able'."
+ },
+ {
+  "n": 5,
+  "type": "completion",
+  "q": "The measurements ___ twice by two different technicians in order to reduce error.",
+  "o": [
+   "were taken",
+   "took",
+   "were taking",
+   "have took"
+  ],
+  "a": 0,
+  "e": "Pengukuran tidak melakukan tindakan, jadi perlu pasif 'were taken'."
+ },
+ {
+  "n": 6,
+  "type": "completion",
+  "q": "The more precisely a dating method measures short spans of time, ___ useful it becomes for archaeologists studying rapid change.",
+  "o": [
+   "the more",
+   "more",
+   "the most",
+   "as more"
+  ],
+  "a": 0,
+  "e": "Pola 'the more ..., the more ...' menuntut bentuk komparatif pada kedua bagian."
+ },
+ {
+  "n": 7,
+  "type": "completion",
+  "q": "Early cartographers were skilled at ___ coastlines from a moving ship, a task that demanded patience and steady hands.",
+  "o": [
+   "to sketch",
+   "sketch",
+   "sketching",
+   "sketched"
+  ],
+  "a": 2,
+  "e": "Preposisi 'at' diikuti gerund, bukan infinitif."
+ },
+ {
+  "n": 8,
+  "type": "completion",
+  "q": "Scholars still debate ___ the first inhabitants of the island arrived by sea or across a land bridge.",
+  "o": [
+   "whether",
+   "unless",
+   "what",
+   "which"
+  ],
+  "a": 0,
+  "e": "'whether ... or ...' adalah penghubung baku untuk dua kemungkinan dalam klausa nomina."
+ },
+ {
+  "n": 9,
+  "type": "completion",
+  "q": "The committee recommended that the excavation ___ until a valid permit had been obtained.",
+  "o": [
+   "is suspended",
+   "be suspended",
+   "was suspended",
+   "will be suspended"
+  ],
+  "a": 1,
+  "e": "Setelah 'recommended that' dipakai subjunctive: kata kerja bentuk dasar 'be suspended'."
+ },
+ {
+  "n": 10,
+  "type": "completion",
+  "q": "The climate of the coastal plain differs ___ from that of the plateau, where nights are considerably cooler.",
+  "o": [
+   "marked",
+   "markedly",
+   "markedness",
+   "more marked"
+  ],
+  "a": 1,
+  "e": "Kata keterangan 'markedly' diperlukan untuk menerangkan kata kerja 'differs'."
+ },
+ {
+  "n": 11,
+  "type": "completion",
+  "q": "Each of the vessels unearthed at the site ___ a narrow base, suggesting that it was designed for storage.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "were having"
+  ],
+  "a": 1,
+  "e": "'Each of the + kata benda jamak' tetap diikuti kata kerja tunggal 'has'."
+ },
+ {
+  "n": 12,
+  "type": "completion",
+  "q": "___ the region receives less than ten centimeters of rain a year, it supports a surprising variety of plants.",
+  "o": [
+   "Although",
+   "Despite",
+   "Because of",
+   "Nevertheless"
+  ],
+  "a": 0,
+  "e": "Klausa 'the region receives ...' butuh konjungsi 'Although', bukan preposisi 'Despite'."
+ },
+ {
+  "n": 13,
+  "type": "completion",
+  "q": "The new regulations do not permit visitors ___ the sealed chambers without a guide.",
+  "o": [
+   "entering",
+   "to enter",
+   "enter",
+   "entered"
+  ],
+  "a": 1,
+  "e": "Pola 'permit + objek + to-infinitive': 'permit visitors to enter'."
+ },
+ {
+  "n": 14,
+  "type": "completion",
+  "q": "The results of the second survey were ___ consistent with the first than the team had expected.",
+  "o": [
+   "less",
+   "little",
+   "least",
+   "few"
+  ],
+  "a": 0,
+  "e": "'than' menuntut komparatif, dan 'less' adalah komparatif dari 'little'."
+ },
+ {
+  "n": 15,
+  "type": "completion",
+  "q": "The inscription was ___ worn that only a few characters could still be read.",
+  "o": [
+   "so",
+   "such",
+   "too",
+   "very"
+  ],
+  "a": 0,
+  "e": "Pola 'so + adjective + that' dipakai untuk menyatakan akibat."
+ },
+ {
+  "n": 16,
+  "type": "error",
+  "q": "<u>The number of</u> <u>visitors to the museum</u> <u>have increased</u> <u>steadily since 2010</u>.",
+  "o": [
+   "The number of",
+   "visitors to the museum",
+   "have increased",
+   "steadily since 2010"
+  ],
+  "a": 2,
+  "e": "'The number of' + kata benda jamak tetap memakai kata kerja tunggal: 'has increased'."
+ },
+ {
+  "n": 17,
+  "type": "error",
+  "q": "<u>Researchers</u> <u>have long known</u> <u>that children acquire language</u> <u>more quick than adults do</u>.",
+  "o": [
+   "Researchers",
+   "have long known",
+   "that children acquire language",
+   "more quick than adults do"
+  ],
+  "a": 3,
+  "e": "'quick' harus menjadi adverb 'quickly' karena menerangkan kata kerja 'acquire'."
+ },
+ {
+  "n": 18,
+  "type": "error",
+  "q": "<u>Applicants are evaluated</u> <u>on the basis of their writing,</u> <u>their analytical skills,</u> <u>and how well do they work in teams</u>.",
+  "o": [
+   "Applicants are evaluated",
+   "on the basis of their writing,",
+   "their analytical skills,",
+   "and how well do they work in teams"
+  ],
+  "a": 3,
+  "e": "Harus sejajar dengan 'their writing' dan 'their analytical skills', jadi 'how well they work in teams' tanpa 'do'."
+ },
+ {
+  "n": 19,
+  "type": "error",
+  "q": "<u>Despite of</u> <u>the shortage of funding,</u> <u>the team completed</u> <u>the survey on schedule</u>.",
+  "o": [
+   "Despite of",
+   "the shortage of funding,",
+   "the team completed",
+   "the survey on schedule"
+  ],
+  "a": 0,
+  "e": "'Despite' tidak pernah diikuti 'of'; cukup 'Despite the shortage'."
+ },
+ {
+  "n": 20,
+  "type": "error",
+  "q": "<u>A virus</u> <u>is neither a plant</u> <u>or an animal</u> <u>but a package of genetic material</u>.",
+  "o": [
+   "A virus",
+   "is neither a plant",
+   "or an animal",
+   "but a package of genetic material"
+  ],
+  "a": 2,
+  "e": "Pasangan baku adalah 'neither ... nor ...', bukan 'neither ... or'."
+ },
+ {
+  "n": 21,
+  "type": "error",
+  "q": "<u>Of the two dating methods,</u> <u>the second</u> <u>proved</u> <u>the most reliable under field conditions</u>.",
+  "o": [
+   "Of the two dating methods,",
+   "the second",
+   "proved",
+   "the most reliable under field conditions"
+  ],
+  "a": 3,
+  "e": "Hanya dua hal yang dibandingkan, jadi dipakai komparatif 'the more reliable', bukan superlatif."
+ },
+ {
+  "n": 22,
+  "type": "error",
+  "q": "<u>The samples</u> <u>should been stored</u> <u>at a low temperature</u> <u>to prevent contamination</u>.",
+  "o": [
+   "The samples",
+   "should been stored",
+   "at a low temperature",
+   "to prevent contamination"
+  ],
+  "a": 1,
+  "e": "Modal perfect pasif dibentuk 'should have been stored'."
+ },
+ {
+  "n": 23,
+  "type": "error",
+  "q": "<u>The research team</u> <u>spent</u> <u>a enormous amount of time</u> <u>cataloguing the fragments</u>.",
+  "o": [
+   "The research team",
+   "spent",
+   "a enormous amount of time",
+   "cataloguing the fragments"
+  ],
+  "a": 2,
+  "e": "Sebelum bunyi vokal dipakai artikel 'an': 'an enormous amount of time'."
+ },
+ {
+  "n": 24,
+  "type": "error",
+  "q": "<u>Because</u> <u>the rainfall was unusually low,</u> <u>fewer water</u> <u>was available for irrigation</u>.",
+  "o": [
+   "Because",
+   "the rainfall was unusually low,",
+   "fewer water",
+   "was available for irrigation"
+  ],
+  "a": 2,
+  "e": "'water' tidak dapat dihitung, jadi memakai 'less water', bukan 'fewer water'."
+ },
+ {
+  "n": 25,
+  "type": "error",
+  "q": "<u>The theory,</u> <u>that was first proposed in the 1950s,</u> <u>has since been revised</u> <u>several times</u>.",
+  "o": [
+   "The theory,",
+   "that was first proposed in the 1950s,",
+   "has since been revised",
+   "several times"
+  ],
+  "a": 1,
+  "e": "Klausa relatif non-restriktif setelah koma memakai 'which', bukan 'that'."
+ },
+ {
+  "n": 26,
+  "type": "error",
+  "q": "<u>The team</u> <u>has completed</u> <u>the survey</u> <u>last month</u>.",
+  "o": [
+   "The team",
+   "has completed",
+   "the survey",
+   "last month"
+  ],
+  "a": 1,
+  "e": "Keterangan waktu lampau 'last month' menuntut simple past 'completed'."
+ },
+ {
+  "n": 27,
+  "type": "error",
+  "q": "<u>The committee</u> <u>decided</u> <u>postponing the hearing</u> <u>until spring</u>.",
+  "o": [
+   "The committee",
+   "decided",
+   "postponing the hearing",
+   "until spring"
+  ],
+  "a": 2,
+  "e": "'decide' diikuti to-infinitive: 'decided to postpone'."
+ },
+ {
+  "n": 28,
+  "type": "error",
+  "q": "<u>The manuscript</u> <u>was wrote</u> <u>in a script</u> <u>that few scholars could read</u>.",
+  "o": [
+   "The manuscript",
+   "was wrote",
+   "in a script",
+   "that few scholars could read"
+  ],
+  "a": 1,
+  "e": "Pasif dibentuk 'was + past participle': 'was written'."
+ },
+ {
+  "n": 29,
+  "type": "error",
+  "q": "<u>Neither of the two hypotheses</u> <u>explain</u> <u>the sudden disappearance</u> <u>of the settlement</u>.",
+  "o": [
+   "Neither of the two hypotheses",
+   "explain",
+   "the sudden disappearance",
+   "of the settlement"
+  ],
+  "a": 1,
+  "e": "'Neither of' diikuti kata kerja tunggal: 'explains'."
+ },
+ {
+  "n": 30,
+  "type": "error",
+  "q": "<u>Although</u> <u>the instrument was expensive,</u> <u>but the laboratory</u> <u>decided to buy it</u>.",
+  "o": [
+   "Although",
+   "the instrument was expensive,",
+   "but the laboratory",
+   "decided to buy it"
+  ],
+  "a": 2,
+  "e": "Cukup satu konjungsi; 'Although ... but ...' tidak dipakai bersamaan."
+ },
+ {
+  "n": 31,
+  "type": "error",
+  "q": "<u>The discovery</u> <u>was significance</u> <u>because it provided</u> <u>the first evidence of agriculture in the region</u>.",
+  "o": [
+   "The discovery",
+   "was significance",
+   "because it provided",
+   "the first evidence of agriculture in the region"
+  ],
+  "a": 1,
+  "e": "Predikat butuh adjective: 'was significant'."
+ },
+ {
+  "n": 32,
+  "type": "error",
+  "q": "<u>Between you and I,</u> <u>the second proposal</u> <u>seems more practical</u> <u>than the first</u>.",
+  "o": [
+   "Between you and I,",
+   "the second proposal",
+   "seems more practical",
+   "than the first"
+  ],
+  "a": 0,
+  "e": "Setelah preposisi 'between' dipakai pronomina objek: 'you and me'."
+ },
+ {
+  "n": 33,
+  "type": "error",
+  "q": "<u>The scholar</u> <u>who he wrote</u> <u>the article</u> <u>teaches at the university</u>.",
+  "o": [
+   "The scholar",
+   "who he wrote",
+   "the article",
+   "teaches at the university"
+  ],
+  "a": 1,
+  "e": "Subjek klausa relatif 'who' langsung diikuti kata kerja: 'who wrote'."
+ },
+ {
+  "n": 34,
+  "type": "error",
+  "q": "<u>The building,</u> <u>the roof of that</u> <u>collapsed in the storm,</u> <u>has been closed for repairs</u>.",
+  "o": [
+   "The building,",
+   "the roof of that",
+   "collapsed in the storm,",
+   "has been closed for repairs"
+  ],
+  "a": 1,
+  "e": "Klausa relatif kepemilikan memakai 'the roof of which', bukan 'the roof of that'."
+ },
+ {
+  "n": 35,
+  "type": "error",
+  "q": "<u>Since 2015,</u> <u>the institute</u> <u>is conducting</u> <u>annual surveys of the reef</u>.",
+  "o": [
+   "Since 2015,",
+   "the institute",
+   "is conducting",
+   "annual surveys of the reef"
+  ],
+  "a": 2,
+  "e": "'Since 2015' menuntut present perfect continuous: 'has been conducting'."
+ },
+ {
+  "n": 36,
+  "type": "error",
+  "q": "<u>The second site is</u> <u>not as</u> <u>richly decorated</u> <u>than the first</u>.",
+  "o": [
+   "The second site is",
+   "not as",
+   "richly decorated",
+   "than the first"
+  ],
+  "a": 3,
+  "e": "Pola baku 'as + adjective/adverb + as', bukan 'than'."
+ },
+ {
+  "n": 37,
+  "type": "error",
+  "q": "<u>One of the most influential</u> <u>archaeologist</u> <u>of the twentieth century</u> <u>worked at this site</u>.",
+  "o": [
+   "One of the most influential",
+   "archaeologist",
+   "of the twentieth century",
+   "worked at this site"
+  ],
+  "a": 1,
+  "e": "'One of the + kata benda jamak': 'archaeologists'."
+ },
+ {
+  "n": 38,
+  "type": "error",
+  "q": "<u>The diet of the islanders</u> <u>consisted</u> <u>mainly</u> <u>with fish and rice</u>.",
+  "o": [
+   "The diet of the islanders",
+   "consisted",
+   "mainly",
+   "with fish and rice"
+  ],
+  "a": 3,
+  "e": "'consist' selalu diikuti 'of', bukan 'with'."
+ },
+ {
+  "n": 39,
+  "type": "error",
+  "q": "<u>The tablets</u> <u>were extremely fragile,</u> <u>so the conservator</u> <u>handled it with great care</u>.",
+  "o": [
+   "The tablets",
+   "were extremely fragile,",
+   "so the conservator",
+   "handled it with great care"
+  ],
+  "a": 3,
+  "e": "'The tablets' jamak, jadi pronomina objeknya 'them'."
+ },
+ {
+  "n": 40,
+  "type": "error",
+  "q": "<u>The team will begin</u> <u>the excavation</u> <u>as soon as</u> <u>the permit will arrive</u>.",
+  "o": [
+   "The team will begin",
+   "the excavation",
+   "as soon as",
+   "the permit will arrive"
+  ],
+  "a": 3,
+  "e": "Klausa waktu setelah 'as soon as' memakai present tense: 'the permit arrives'."
+ }
+]

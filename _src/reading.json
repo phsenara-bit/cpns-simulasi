@@ -1,0 +1,639 @@
+{
+ "passages": [
+  {
+   "id": "P1",
+   "title": "Continental Drift and Plate Tectonics",
+   "text": "At the beginning of the twentieth century, most geologists believed that the continents had always occupied their present positions. The idea that landmasses might move was considered eccentric, and the man who proposed it most forcefully, the German meteorologist Alfred Wegener, spent much of his career being dismissed by specialists in other fields. Wegener noticed that the coastlines of South America and Africa fit together like pieces of a puzzle. He also found that identical fossils of ancient plants and reptiles appeared on both sides of the Atlantic, in places where the intervening ocean made migration impossible.\n\nIn 1912 Wegener presented the hypothesis of continental drift. According to his account, the continents had once formed a single supercontinent, which he called Pangaea, surrounded by a vast ocean. Over hundreds of millions of years, Pangaea had broken apart and its fragments had drifted to their current locations. Wegener supported the argument with evidence from rocks, fossils, and ancient climates. Coal deposits in Antarctica, for example, suggested that the now-frozen continent had once been warm and forested.\n\nHis critics raised an obvious objection. Wegener could not explain what force was powerful enough to move continents through the solid rock of the ocean floor, and his estimates of the speed of drift seemed implausible. For several decades, most geologists therefore treated continental drift as an interesting but unproven speculation.\n\nThe question was reopened in the 1950s, when surveys of the ocean floor revealed a chain of underwater mountains running through the middle of the Atlantic. Rock samples showed that the sea floor was youngest near the ridge and older farther away, as if new crust were being created at the ridge and spreading outward. This process, sea-floor spreading, supplied the mechanism Wegener had lacked. By the late 1960s, continental drift had been absorbed into the broader theory of plate tectonics, which remains the foundation of modern geology.",
+   "questions": [
+    {
+     "n": 1,
+     "q": "What does the passage mainly discuss?",
+     "o": [
+      "Methods used to measure the speed of ocean currents",
+      "How the theory of moving continents gained acceptance",
+      "The fossils that prove Africa and South America were once joined",
+      "The training of early twentieth-century meteorologists"
+     ],
+     "a": 1,
+     "e": "Paragraf 1-4 mengisahkan perjalanan gagasan drift dari ditolak hingga diterima dalam plate tectonics."
+    },
+    {
+     "n": 2,
+     "q": "According to the passage, Alfred Wegener worked as",
+     "o": [
+      "a meteorologist",
+      "a railroad engineer",
+      "a museum curator",
+      "a geologist"
+     ],
+     "a": 0,
+     "e": "Teks menyebut \"the German meteorologist Alfred Wegener\"."
+    },
+    {
+     "n": 3,
+     "q": "According to the passage, Pangaea was",
+     "o": [
+      "a single landmass that later broke apart",
+      "a mountain range beneath the Atlantic",
+      "the first fossil evidence of continental drift",
+      "an ancient ocean that separated the continents"
+     ],
+     "a": 0,
+     "e": "Pangaea dijelaskan sebagai \"a single supercontinent\" yang kemudian pecah."
+    },
+    {
+     "n": 4,
+     "q": "What did coal deposits in Antarctica suggest to Wegener?",
+     "o": [
+      "That coal forms only in cold climates",
+      "That Antarctica had always been covered with thick ice and snow",
+      "That the continent had once been warm and forested",
+      "That the continent was younger than Africa"
+     ],
+     "a": 2,
+     "e": "Teks: coal di Antartika menunjukkan benua itu \"had once been warm and forested\"."
+    },
+    {
+     "n": 5,
+     "q": "What was the main objection raised by Wegener's critics?",
+     "o": [
+      "His theory contradicted scientific estimates of the age of the Earth",
+      "His fossil evidence had been collected by amateurs",
+      "He refused to publish his findings",
+      "He could not identify a force strong enough to move continents"
+     ],
+     "a": 3,
+     "e": "Kritik utama: Wegener \"could not explain what force\" yang mampu menggerakkan benua."
+    },
+    {
+     "n": 6,
+     "q": "Surveys of the ocean floor in the 1950s showed that",
+     "o": [
+      "the ocean floor was made of continental rock",
+      "the Atlantic ridge was no longer active",
+      "rock near the ridge was younger than rock farther away",
+      "the sea floor was roughly the same age in every part of the ocean"
+     ],
+     "a": 2,
+     "e": "Sampel batuan: dasar laut \"youngest near the ridge and older farther away\"."
+    },
+    {
+     "n": 7,
+     "q": "It can be inferred that acceptance of continental drift depended on",
+     "o": [
+      "discovering older fossils in Europe",
+      "finding a physical mechanism that could move the continents",
+      "convincing meteorologists rather than specialists in geology",
+      "measuring the depth of the Atlantic"
+     ],
+     "a": 1,
+     "e": "Drift baru diterima setelah sea-floor spreading \"supplied the mechanism Wegener had lacked\"."
+    },
+    {
+     "n": 8,
+     "q": "The word \"dismissed\" in the passage is closest in meaning to",
+     "o": [
+      "copied",
+      "rejected",
+      "praised",
+      "employed"
+     ],
+     "a": 1,
+     "e": "\"Dismissed\" di sini berarti gagasannya ditolak atau dianggap tidak serius."
+    },
+    {
+     "n": 9,
+     "q": "The word \"implausible\" in the passage is closest in meaning to",
+     "o": [
+      "clearly explained",
+      "difficult to believe",
+      "carefully measured",
+      "widely published"
+     ],
+     "a": 1,
+     "e": "\"Implausible\" = sulit dipercaya, karena kecepatan drift dianggap tidak masuk akal."
+    },
+    {
+     "n": 10,
+     "q": "Why does the author mention the way the coastlines of South America and Africa fit together?",
+     "o": [
+      "To show that the two continents are still moving",
+      "To explain how the Atlantic was formed",
+      "To criticize modern mapmaking",
+      "To give an example of evidence Wegener used"
+     ],
+     "a": 3,
+     "e": "Kecocokan garis pantai disebut sebagai salah satu bukti yang dipakai Wegener."
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "Coral Reefs and Their Algal Partners",
+   "text": "Coral reefs occupy less than one percent of the ocean floor, yet they shelter roughly a quarter of all marine species. This disproportion is possible because reef-building corals are not simply animals. Each coral polyp is a small creature with tentacles and a stomach, but it lives in partnership with microscopic algae called zooxanthellae, which reside inside its tissues. The algae photosynthesize and pass sugars to the coral; in return, the coral supplies shelter and nutrients. The partnership is so efficient that it allows corals to build limestone skeletons in clear, warm, nutrient-poor water where few other large organisms could thrive.\n\nThe arrangement is also fragile. Zooxanthellae are sensitive to temperature, and when the water becomes too warm they produce harmful substances and are expelled by their host. Without the algae, the coral loses most of its color, the phenomenon known as bleaching, and much of its food supply. A bleached coral is not dead, and it can recover if conditions improve within a few weeks. If the heat persists, however, the animal starves and the reef begins to crumble.\n\nReefs face additional pressures. Coastal development sends sediment into the water, blocking the light that the algae need. Agricultural runoff supplies nutrients that encourage seaweed, which competes with young corals for space. Destructive fishing methods break the limestone framework that other organisms depend on. Each stressor weakens the reef's ability to recover from the next, so scientists increasingly describe the threats as cumulative rather than separate.\n\nConservation efforts have therefore shifted from protecting individual species to protecting the conditions that allow reefs to function. Marine protected areas limit fishing and anchor damage, while restoration projects grow coral fragments in nurseries and transplant them onto damaged reefs. Neither approach addresses the warming ocean itself, which is why researchers argue that local management must be combined with global reductions in greenhouse gas emissions.",
+   "questions": [
+    {
+     "n": 11,
+     "q": "What does the passage mainly discuss?",
+     "o": [
+      "Methods used by marine scientists to measure changes in ocean temperature",
+      "The economic value of fishing near reefs",
+      "The partnership that supports coral reefs and the dangers they face",
+      "The life cycle of a single coral polyp"
+     ],
+     "a": 2,
+     "e": "Paragraf 1 membahas simbiosis, paragraf 2-4 membahas ancaman dan upaya konservasi."
+    },
+    {
+     "n": 12,
+     "q": "According to the passage, what does the coral provide to the zooxanthellae?",
+     "o": [
+      "A hard limestone skeleton",
+      "Protection from strong sunlight",
+      "Sugar produced by photosynthesis",
+      "Shelter and nutrients"
+     ],
+     "a": 3,
+     "e": "Teks: \"the coral supplies shelter and nutrients\" kepada alga."
+    },
+    {
+     "n": 13,
+     "q": "According to the passage, a bleached coral can recover if",
+     "o": [
+      "it is moved to deeper water",
+      "the reef is protected from fishing for several years",
+      "new algae are added by scientists",
+      "the water cools within a few weeks"
+     ],
+     "a": 3,
+     "e": "Karang bisa pulih \"if conditions improve within a few weeks\", yaitu saat suhu turun."
+    },
+    {
+     "n": 14,
+     "q": "Sediment from coastal development harms reefs by",
+     "o": [
+      "raising the temperature of the water around the reef",
+      "weakening the limestone skeleton",
+      "introducing new species of fish",
+      "blocking the light that the algae need"
+     ],
+     "a": 3,
+     "e": "Sedimen \"blocking the light that the algae need\"."
+    },
+    {
+     "n": 15,
+     "q": "What problem does agricultural runoff create for reefs?",
+     "o": [
+      "It lowers the salt content of the sea and harms young fish",
+      "It kills the algae inside the coral",
+      "It makes the water too clear",
+      "It encourages seaweed that competes with young corals"
+     ],
+     "a": 3,
+     "e": "Limbah pertanian memicu seaweed yang \"competes with young corals for space\"."
+    },
+    {
+     "n": 16,
+     "q": "Destructive fishing methods damage reefs by",
+     "o": [
+      "increasing the temperature of the reef",
+      "breaking the limestone framework",
+      "polluting the water with chemicals",
+      "removing all the fish from the area"
+     ],
+     "a": 1,
+     "e": "Metode menangkap ikan merusak \"the limestone framework\"."
+    },
+    {
+     "n": 17,
+     "q": "It can be inferred that local conservation efforts alone may not be enough because",
+     "o": [
+      "they focus only on fish populations",
+      "they are too expensive for most developing countries",
+      "they do not address the warming of the ocean",
+      "they require international permission"
+     ],
+     "a": 2,
+     "e": "Teks: \"Neither approach addresses the warming ocean itself\"."
+    },
+    {
+     "n": 18,
+     "q": "The word \"thrive\" in the passage is closest in meaning to",
+     "o": [
+      "compete",
+      "reproduce slowly",
+      "hide",
+      "grow well"
+     ],
+     "a": 3,
+     "e": "\"Thrive\" berarti tumbuh dan berkembang dengan baik."
+    },
+    {
+     "n": 19,
+     "q": "The word \"cumulative\" in the passage is closest in meaning to",
+     "o": [
+      "building up over time",
+      "caused by fishing",
+      "unrelated to one another",
+      "easy to reverse"
+     ],
+     "a": 0,
+     "e": "\"Cumulative\" = menumpuk/bertambah, tiap stresor memperlemah pemulihan berikutnya."
+    },
+    {
+     "n": 20,
+     "q": "Why does the author mention that reefs occupy less than one percent of the ocean floor?",
+     "o": [
+      "To show that reefs are disappearing",
+      "To stress how small most reefs are",
+      "To compare coral reefs with the world's tropical rain forests",
+      "To emphasize their importance relative to their size"
+     ],
+     "a": 3,
+     "e": "Angka itu dipakai untuk menonjolkan bahwa area kecil menampung seperempat spesies laut."
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "The Great Migration",
+   "text": "Between roughly 1916 and 1970, more than six million African Americans left the rural South for cities in the North and West. Historians call this movement the Great Migration, and it transformed both the regions the migrants left and the cities they entered. The scale of the migration was extraordinary: in 1910, nine out of ten African Americans lived in the South, most of them in rural areas. By 1970, nearly half lived outside the South, and the majority of those were urban residents.\n\nSeveral forces pushed families northward. Cotton farming had long depended on the labor of sharecroppers, who rented land in exchange for a share of the harvest. When the boll weevil destroyed cotton fields across the South in the 1910s and 1920s, many sharecroppers lost their livelihoods. At the same time, the legal system of segregation restricted where Black families could live, work, and send their children to school. Violence and intimidation made life in many communities dangerous.\n\nPulling migrants in the opposite direction were the labor shortages of northern industry. When the First World War cut off the flow of European immigrants, factories in cities such as Chicago, Detroit, and Pittsburgh began recruiting southern workers. Newspapers like the Chicago Defender, which circulated widely in the South, printed job listings and accounts of better wages, and some employers paid the train fare of new hires.\n\nThe consequences were profound. Migrants built vibrant neighborhoods and cultural institutions, and the migration reshaped American music, literature, and politics. Yet the cities were not always welcoming. Competition for housing and jobs produced racial tensions, and restrictive covenants and discriminatory lending confined Black families to segregated districts. The Great Migration thus delivered both new opportunities and new forms of inequality.",
+   "questions": [
+    {
+     "n": 21,
+     "q": "What does the passage mainly discuss?",
+     "o": [
+      "Housing policy in northern cities",
+      "The history of cotton farming in the South",
+      "The causes and effects of the Great Migration",
+      "The founding and influence of the Chicago Defender"
+     ],
+     "a": 2,
+     "e": "Paragraf 2-3 membahas penyebab, paragraf 4 membahas dampaknya."
+    },
+    {
+     "n": 22,
+     "q": "What effect did the boll weevil have on southern sharecroppers?",
+     "o": [
+      "It destroyed cotton fields and cost them their livelihoods",
+      "It raised the price of cotton",
+      "It forced landowners to raise wages for the workers they hired",
+      "It made them move to Europe"
+     ],
+     "a": 0,
+     "e": "Boll weevil menghancurkan ladang kapas sehingga banyak sharecropper \"lost their livelihoods\"."
+    },
+    {
+     "n": 23,
+     "q": "According to the passage, the legal system of segregation",
+     "o": [
+      "was abolished during the First World War",
+      "restricted where Black families could live and work",
+      "encouraged migration to the South",
+      "applied only to schools and other public buildings in the South"
+     ],
+     "a": 1,
+     "e": "Segregasi \"restricted where Black families could live, work, and send their children to school\"."
+    },
+    {
+     "n": 24,
+     "q": "What made northern factories recruit southern workers during the First World War?",
+     "o": [
+      "The closing of southern schools",
+      "The expansion of cotton farming",
+      "The shortage of labor after European immigration was cut off",
+      "New laws requiring factories to hire equal numbers of workers"
+     ],
+     "a": 2,
+     "e": "Perang memutus arus imigran Eropa sehingga pabrik kekurangan tenaga kerja."
+    },
+    {
+     "n": 25,
+     "q": "What role did the Chicago Defender play in the migration?",
+     "o": [
+      "It printed job listings and reports of better wages",
+      "It criticized migrants for leaving their families behind",
+      "It published the first census of the South",
+      "It organized the train companies"
+     ],
+     "a": 0,
+     "e": "Koran itu memuat \"job listings and accounts of better wages\"."
+    },
+    {
+     "n": 26,
+     "q": "By 1970, where did nearly half of African Americans live?",
+     "o": [
+      "Outside the South",
+      "In Europe",
+      "In southern cities",
+      "In the rural South"
+     ],
+     "a": 0,
+     "e": "Teks: \"By 1970, nearly half lived outside the South\"."
+    },
+    {
+     "n": 27,
+     "q": "It can be inferred that some employers paid the train fare of new workers because",
+     "o": [
+      "the government required it",
+      "the railroad companies offered free tickets",
+      "they wanted to reduce wages",
+      "labor was scarce and they needed workers"
+     ],
+     "a": 3,
+     "e": "Mereka membayari tiket karena sedang mencari pekerja di tengah kelangkaan tenaga kerja."
+    },
+    {
+     "n": 28,
+     "q": "The word \"circulated\" in the passage is closest in meaning to",
+     "o": [
+      "was distributed",
+      "was sold",
+      "was officially banned",
+      "was translated"
+     ],
+     "a": 0,
+     "e": "\"Circulated widely\" berarti disebarkan/diedarkan secara luas."
+    },
+    {
+     "n": 29,
+     "q": "The word \"confined\" in the passage is closest in meaning to",
+     "o": [
+      "restricted",
+      "employed",
+      "welcomed warmly",
+      "moved"
+     ],
+     "a": 0,
+     "e": "\"Confined\" = dibatasi, keluarga kulit hitam terkurung di distrik tersegregasi."
+    },
+    {
+     "n": 30,
+     "q": "Why does the author mention music, literature, and politics?",
+     "o": [
+      "To list the jobs migrants found",
+      "To show the cultural influence of the migration",
+      "To explain why the migration ended",
+      "To compare conditions in northern and southern schools"
+     ],
+     "a": 1,
+     "e": "Migrasi \"reshaped American music, literature, and politics\" menunjukkan dampak budayanya."
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "title": "The Shipping Container",
+   "text": "In 1956, a trucking entrepreneur named Malcom McLean loaded fifty-eight metal boxes onto a converted tanker and sailed them from Newark to Houston. The experiment was modest, but it inaugurated a system that would reorganize world trade. Before containerization, cargo was handled piece by piece. Longshoremen loaded sacks, barrels, and crates into a ship's hold, a process that could take as long as the voyage itself. A ship might spend more days in port than at sea, and theft and breakage were routine.\n\nThe container changed the economics of shipping because it moved the unit of handling from the individual item to the box. A crane could lift a container directly from a truck chassis to a ship in minutes, and the same box could continue by rail or road without being unpacked. Ports that adopted the new system saw turnaround times fall from weeks to hours. Freight rates dropped sharply, and goods that had once been too bulky for international trade became commonplace.\n\nContainerization also reshaped cities and labor markets. Older ports, built along narrow urban waterfronts, could not provide the acres of flat land that container terminals required. Shipping therefore migrated to spacious harbors such as Rotterdam and Los Angeles, while historic ports in Manhattan and London declined. The docks themselves needed far fewer workers: a crane operator and a small crew could replace gangs of hundreds. Longshore unions negotiated severance packages and job guarantees, but employment in traditional dockwork fell steadily.\n\nEconomists regard the container as one of the enabling technologies of globalization. By making transport cheap and predictable, it allowed manufacturers to separate production into stages and locate each stage where costs were lowest. The shipping container is rarely noticed by consumers, yet the price of imported clothing, electronics, and food reflects its quiet influence.",
+   "questions": [
+    {
+     "n": 31,
+     "q": "What does the passage mainly discuss?",
+     "o": [
+      "The decline of the longshore unions",
+      "How the shipping container transformed trade and port cities",
+      "The career of Malcom McLean and the rise of his trucking company",
+      "The history of the port of Houston"
+     ],
+     "a": 1,
+     "e": "Paragraf 1-2 membahas efisiensi, paragraf 3-4 dampak pada kota dan perdagangan global."
+    },
+    {
+     "n": 32,
+     "q": "According to the passage, before containerization, a ship might",
+     "o": [
+      "sail without a crew",
+      "spend more days in port than at sea",
+      "carry only fifty-eight boxes at a time",
+      "avoid crowded harbors"
+     ],
+     "a": 1,
+     "e": "Teks: \"A ship might spend more days in port than at sea\"."
+    },
+    {
+     "n": 33,
+     "q": "What did McLean do in 1956?",
+     "o": [
+      "He sailed fifty-eight metal boxes from Newark to Houston",
+      "He designed a new type of crane",
+      "He built the first modern container terminal in the United States",
+      "He opened a factory in Detroit"
+     ],
+     "a": 0,
+     "e": "Ia memuat 58 kotak logam ke tanker dan berlayar dari Newark ke Houston."
+    },
+    {
+     "n": 34,
+     "q": "Why did historic ports such as Manhattan and London decline?",
+     "o": [
+      "They lacked the flat land that container terminals required",
+      "Their workers refused to use cranes",
+      "The government eventually closed them to make room for new roads",
+      "They were too far from the ocean"
+     ],
+     "a": 0,
+     "e": "Pelabuhan lama tidak punya \"acres of flat land\" untuk terminal peti kemas."
+    },
+    {
+     "n": 35,
+     "q": "What happened to employment in traditional dockwork?",
+     "o": [
+      "It moved to Rotterdam",
+      "It fell steadily",
+      "It stayed the same",
+      "It rose sharply"
+     ],
+     "a": 1,
+     "e": "Teks: \"employment in traditional dockwork fell steadily\"."
+    },
+    {
+     "n": 36,
+     "q": "How did the container reduce the cost of handling cargo?",
+     "o": [
+      "It made ships travel faster",
+      "It reduced the weight of goods",
+      "It let cranes move sealed boxes between ships and trains",
+      "It eliminated the need for ports and for dockworkers entirely"
+     ],
+     "a": 2,
+     "e": "Crane memindahkan peti dalam hitungan menit dan isinya tidak perlu dibongkar."
+    },
+    {
+     "n": 37,
+     "q": "It can be inferred that manufacturers could separate production into stages because",
+     "o": [
+      "workers were willing to move abroad",
+      "transport had become cheap and predictable",
+      "containers could carry only one type of product at a time",
+      "governments offered tax reductions"
+     ],
+     "a": 1,
+     "e": "Teks menghubungkan \"cheap and predictable\" transport dengan pemisahan tahap produksi."
+    },
+    {
+     "n": 38,
+     "q": "The word \"routine\" in the passage is closest in meaning to",
+     "o": [
+      "dangerous",
+      "common",
+      "rare",
+      "expensive"
+     ],
+     "a": 1,
+     "e": "\"Theft and breakage were routine\" = hal biasa yang sering terjadi."
+    },
+    {
+     "n": 39,
+     "q": "The word \"enabling\" in the passage is closest in meaning to",
+     "o": [
+      "making possible",
+      "temporary",
+      "expensive",
+      "very modern and efficient"
+     ],
+     "a": 0,
+     "e": "\"Enabling technologies\" = teknologi yang memungkinkan sesuatu terjadi."
+    },
+    {
+     "n": 40,
+     "q": "Why does the author mention that a ship might spend more days in port than at sea?",
+     "o": [
+      "To show how inefficient the old method of handling cargo was",
+      "To describe in detail the physical labor of the longshoremen",
+      "To compare American and European ports",
+      "To explain why ships were built larger"
+     ],
+     "a": 0,
+     "e": "Contoh itu menegaskan lambatnya bongkar-muat sebelum ada peti kemas."
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "title": "Sleep and Memory",
+   "text": "For much of the twentieth century, sleep was regarded as a passive state in which the brain simply rested. That view changed as researchers began recording electrical activity in the sleeping brain. They found that sleep is composed of distinct stages that cycle roughly every ninety minutes, and that the brain remains highly active throughout. One stage, characterized by rapid eye movements and vivid dreams, occupies about a fifth of adult sleep. Another, known as slow-wave sleep, is marked by large, slow electrical waves.\n\nA growing body of evidence suggests that sleep plays an active role in memory. In a typical experiment, participants learn a list of words or a simple skill and are then tested either after a night of sleep or after an equal period of waking. Those who sleep generally remember more, and the advantage is greatest for material learned shortly before bedtime. Brain imaging studies offer a possible explanation: during slow-wave sleep, the hippocampus, a structure important for forming new memories, appears to replay patterns of activity that occurred during learning. These patterns are thought to be transferred gradually to the cortex, where they become more stable.\n\nThe findings have practical implications. Students who sacrifice sleep to study may retain less than those who review their notes and then rest. Shift workers and new parents, whose sleep is frequently interrupted, may face measurable costs in learning and attention. Some researchers have even begun testing whether specific sounds played during sleep can enhance the consolidation of particular memories, although the results so far are preliminary.\n\nNot every claim about sleep survives scrutiny. The popular idea that we can learn new material, such as a foreign language, by playing recordings during the night has little support; the brain does not appear to absorb new information while unconscious. What sleep seems to do is stabilize and reorganize what has already been learned.",
+   "questions": [
+    {
+     "n": 41,
+     "q": "What does the passage mainly discuss?",
+     "o": [
+      "The treatment of sleep disorders",
+      "The effect of noise and light on the sleep of adults",
+      "How dreams are interpreted",
+      "The stages of sleep and their role in memory"
+     ],
+     "a": 3,
+     "e": "Paragraf 1 menjelaskan tahap tidur, paragraf 2-4 perannya bagi memori."
+    },
+    {
+     "n": 42,
+     "q": "How often do the stages of sleep cycle?",
+     "o": [
+      "Every twenty minutes or so",
+      "Once a night",
+      "Every ninety minutes",
+      "Every four hours"
+     ],
+     "a": 2,
+     "e": "Tahap tidur \"cycle roughly every ninety minutes\"."
+    },
+    {
+     "n": 43,
+     "q": "According to the passage, rapid-eye-movement sleep",
+     "o": [
+      "is the deepest and most restful stage of sleep",
+      "lasts only a few seconds",
+      "occupies about a fifth of adult sleep",
+      "occurs only in children"
+     ],
+     "a": 2,
+     "e": "Tahap ini \"occupies about a fifth of adult sleep\"."
+    },
+    {
+     "n": 44,
+     "q": "In the experiments described, participants were tested",
+     "o": [
+      "after two consecutive nights without any sleep",
+      "while they were dreaming vividly",
+      "after sleeping or after an equal period awake",
+      "only after slow-wave sleep"
+     ],
+     "a": 2,
+     "e": "Peserta diuji \"either after a night of sleep or after an equal period of waking\"."
+    },
+    {
+     "n": 45,
+     "q": "What happens in the hippocampus during slow-wave sleep, according to the passage?",
+     "o": [
+      "It stores memories permanently",
+      "It produces the large, slow electrical waves of deep sleep",
+      "It becomes inactive",
+      "It replays patterns of activity from learning"
+     ],
+     "a": 3,
+     "e": "Hippocampus \"appears to replay patterns of activity that occurred during learning\"."
+    },
+    {
+     "n": 46,
+     "q": "What practical conclusion follows from the findings?",
+     "o": [
+      "Students may remember less if they give up sleep to study",
+      "Learning is impossible without dreams",
+      "Students should study all night before an important exam",
+      "Shift workers should sleep during the day instead of at night"
+     ],
+     "a": 0,
+     "e": "Teks: yang mengorbankan tidur \"may retain less than those who review their notes and then rest\"."
+    },
+    {
+     "n": 47,
+     "q": "It can be inferred that learning a language by playing recordings during sleep does not work because",
+     "o": [
+      "sleeping people cannot hear",
+      "the recordings are usually too quiet",
+      "the material is far too difficult for the sleeping brain to process",
+      "the brain does not take in new information while asleep"
+     ],
+     "a": 3,
+     "e": "Teks: \"the brain does not appear to absorb new information while unconscious\"."
+    },
+    {
+     "n": 48,
+     "q": "The word \"consolidation\" in the passage is closest in meaning to",
+     "o": [
+      "frequent interruption",
+      "recording",
+      "strengthening",
+      "forgetting"
+     ],
+     "a": 2,
+     "e": "\"Consolidation\" = pemantapan/penguatan memori."
+    },
+    {
+     "n": 49,
+     "q": "The word \"preliminary\" in the passage is closest in meaning to",
+     "o": [
+      "very promising",
+      "not yet conclusive",
+      "carefully designed and controlled",
+      "widely accepted"
+     ],
+     "a": 1,
+     "e": "\"Preliminary\" = masih awal, belum final."
+    },
+    {
+     "n": 50,
+     "q": "Why does the author mention shift workers and new parents?",
+     "o": [
+      "To explain why some people seem to need less sleep",
+      "To compare two types of jobs",
+      "To show that disrupted sleep has real costs",
+      "To suggest that they should study more"
+     ],
+     "a": 2,
+     "e": "Contoh itu memperlihatkan kerugian nyata dari tidur yang sering terputus."
+    }
+   ]
+  }
+ ]
+}

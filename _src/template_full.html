@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi TOEFL ITP — Paket 2 (140 soal)</title>
+<style>
+:root{--ink:#16202a;--muted:#5b6b7a;--line:#d9e2ea;--accent:#0b6b5c;--bg:#f6f8fa;--warn:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 90px}
+h1{font-size:22px;margin:0 0 4px}
+h2{font-size:18px;margin:26px 0 6px}
+h3{font-size:16px;margin:18px 0 6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.small{color:var(--muted);font-size:14px}
+.pill{display:inline-block;background:#eaf4f1;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.pill.gray{background:#eef2f6;color:#46596b}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:#fff;padding:9px 14px}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button:disabled{opacity:.55;cursor:default}
+@media(max-width:520px){h1{font-size:20px}button.primary{width:100%;padding:14px 18px;font-size:17px}}
+.q{padding:12px 0;border-bottom:1px solid var(--line);transition:background .2s}
+.q:last-child{border-bottom:none}
+.q.live{background:#fffbe9;box-shadow:inset 3px 0 0 #e8c33a}
+.qtext{margin-bottom:8px}
+label.opt{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}
+label.opt:hover{background:#f2f6f9}
+label.correct{background:#e6f4ea}
+label.wrong{background:#fdecea}
+.ul{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;font-weight:600;color:#0b3b33}
+.exp{margin:6px 0 0;padding:8px 10px;background:#f7f9fb;border-left:3px solid var(--line);font-size:14px;color:#34424f;display:none}
+.passage{white-space:pre-wrap;background:#fff;border-left:3px solid #cbd6e0;padding:10px 14px;border-radius:0 8px 8px 0}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+.timer.low{color:var(--warn)}
+.progress{height:8px;background:#e8eef3;border-radius:6px;overflow:hidden;margin:8px 0 4px}
+.progress > i{display:block;height:100%;background:var(--accent);width:0}
+#result{display:none}
+.score{font-size:34px;font-weight:800;line-height:1.1}
+.bar{height:10px;background:#e8eef3;border-radius:6px;overflow:hidden;margin:6px 0 14px}
+.bar > i{display:block;height:100%;background:var(--accent)}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--accent);font-size:14px}
+.transcript{font-size:14px;color:#34424f;background:#f7f9fb;border-radius:8px;padding:8px 10px;margin-top:6px}
+section.step{display:none}
+section.step.active{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ INTRO ============ -->
+  <div class="card" id="intro">
+    <h1>Simulasi TOEFL ITP — Paket 2 <span class="pill">140 soal</span></h1>
+    <p class="small">Listening 50 · Structure 40 · Reading 50 — total 115 menit, mengikuti
+    susunan TOEFL ITP Level 1 yang asli.<br>
+    Skor yang keluar <b>estimasi</b> (skala 310–677), bukan skor resmi ETS.</p>
+    <p class="small">Target MA/PSTI: <b>ITP 450</b> · target aman 480–500.</p>
+    <div class="card" style="background:#f7f9fb;margin:12px 0">
+      <p class="small" style="margin:0"><b>Aturan main (biar skornya jujur):</b></p>
+      <p class="small" style="margin:4px 0 0">
+      1. Audio listening diputar <b>sekali</b>, nggak bisa di-pause atau diulang — seperti tes asli.<br>
+      2. Tiap section punya timer sendiri; habis waktunya section itu berhenti.<br>
+      3. Section berikutnya baru terbuka setelah lo menekan tombol lanjut.</p>
+    </div>
+    <button class="primary" id="startBtn">Mulai simulasi</button>
+    <p class="small" style="margin-top:10px" id="audioInfo">Menyiapkan…</p>
+  </div>
+
+  <!-- ============ SECTION 1 ============ -->
+  <section class="step" id="step1">
+    <h2>Section 1 — Listening Comprehension <span class="small">· 50 soal · 35 menit</span></h2>
+    <div class="card">
+      <p class="small" style="margin-top:0">Narator membacakan tiap pertanyaan dan pilihan A–D, lalu memberi
+      jeda 12 detik. Soal di bawah ini ikut menyala saat dibacakan.</p>
+      <button class="primary" id="playBtn">Putar audio (sekali jalan)</button>
+      <div class="progress" style="margin-top:12px"><i id="audioBar"></i></div>
+      <p class="small" style="margin:0">Posisi audio: <span class="timer" id="audioPos">0:00</span> ·
+      Sisa waktu section: <span class="timer" id="t1">35:00</span></p>
+    </div>
+    <div class="card" id="sec1"></div>
+    <div class="card">
+      <button class="primary" id="toS2">Selesai Listening → Section 2</button>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2 ============ -->
+  <section class="step" id="step2">
+    <h2>Section 2 — Structure and Written Expression <span class="small">· 40 soal · 25 menit</span></h2>
+    <div class="card">
+      <p class="small" style="margin:0">Sisa waktu: <span class="timer" id="t2">25:00</span></p>
+    </div>
+    <div class="card" id="sec2"></div>
+    <div class="card">
+      <button class="primary" id="toS3">Selesai Structure → Section 3</button>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 3 ============ -->
+  <section class="step" id="step3">
+    <h2>Section 3 — Reading Comprehension <span class="small">· 50 soal · 55 menit</span></h2>
+    <div class="card">
+      <p class="small" style="margin:0">Sisa waktu: <span class="timer" id="t3">55:00</span></p>
+    </div>
+    <div id="sec3"></div>
+    <div class="card">
+      <button class="primary" id="finish">Selesai &amp; lihat skor</button>
+      <span class="small" id="warn"></span>
+    </div>
+  </section>
+
+  <div id="result" class="card"></div>
+</div>
+
+<script>
+const D = /*__DATA__*/;
+const ANSWER_KEY = {L:{}, S:{}, R:{}};
+D.listening.forEach(it => ANSWER_KEY.L[it.n] = it.a);
+D.structure.forEach(it => ANSWER_KEY.S[it.n] = it.a);
+D.reading.forEach(p => p.questions.forEach(q => ANSWER_KEY.R[q.n] = q.a));
+
+const T = D.timings;
+let answers = {L:{}, S:{}, R:{}};
+let started = false, audioStarted = false, maxT = 0, liveQ = null;
+const timers = {};
+const AUDIO = new Audio('listening-full-140.m4a');
+AUDIO.preload = 'metadata';
+
+/* ---------- helpers ---------- */
+function mmss(s){ s = Math.max(0, Math.round(s)); return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); }
+function el(id){ return document.getElementById(id); }
+
+function startTimer(key, elId, minutes, onEnd){
+  let sec = minutes*60;
+  el(elId).textContent = mmss(sec);
+  clearInterval(timers[key]);
+  timers[key] = setInterval(() => {
+    sec--;
+    el(elId).textContent = mmss(sec);
+    el(elId).classList.toggle('low', sec <= 300);
+    if (sec <= 0){ clearInterval(timers[key]); if (onEnd) onEnd(); }
+  }, 1000);
+}
+
+/* ---------- render ---------- */
+function opts(item, prefix, itemKey){
+  return item.o.map((t,i) =>
+    `<label class="opt" data-i="${i}"><input type="radio" name="${prefix}${itemKey}" value="${i}"> ` +
+    `${String.fromCharCode(65+i)}. ${t}</label>`).join('');
+}
+
+function renderListening(){
+  let html = '', lastPart = null, partTitle = {
+    A: 'Part A — Short Conversations (soal 1–30)',
+    B: 'Part B — Extended Conversations (soal 31–38)',
+    C: 'Part C — Mini-Lectures (soal 39–50)'
+  };
+  D.listening.forEach(it => {
+    if (it.part !== lastPart){
+      lastPart = it.part;
+      html += `<h3>${partTitle[it.part]}</h3>`;
+    }
+    html += `<div class="q" id="qL${it.n}">
+      <div class="qtext"><b>${it.n}.</b> ${it.q}</div>
+      ${opts(it, 'L', it.n)}
+      <div class="exp" id="eL${it.n}"><b>Jawaban: ${String.fromCharCode(65+it.a)}.</b> ${it.e}
+        <details><summary>Transkrip</summary><div class="transcript">${it.transcript}</div></details></div>
+    </div>`;
+  });
+  el('sec1').innerHTML = html;
+}
+
+function renderStructure(){
+  let html = '';
+  D.structure.forEach(it => {
+    if (it.n === 1) html += `<h3>Structure (soal 1–15)</h3><p class="small">Pilih kata/frasa yang melengkapi kalimat.</p>`;
+    if (it.n === 16) html += `<h3>Written Expression (soal 16–40)</h3><p class="small">Keempat bagian bergaris bawah diberi label A–D. Pilih bagian yang salah.</p>`;
+    html += `<div class="q" id="qS${it.n}">
+      <div class="qtext"><b>${it.n}.</b> ${it.stem}</div>
+      ${opts(it, 'S', it.n)}
+      <div class="exp" id="eS${it.n}"><b>Jawaban: ${String.fromCharCode(65+it.a)}.</b> ${it.e}</div>
+    </div>`;
+  });
+  el('sec2').innerHTML = html;
+}
+
+function renderReading(){
+  el('sec3').innerHTML = D.reading.map((p, pi) => `
+    <div class="card">
+      <h3 style="margin-top:0">Passage ${pi+1}${p.title ? ' — ' + p.title : ''}</h3>
+      <div class="passage">${p.text}</div>
+      ${p.questions.map(q => `<div class="q" id="qR${q.n}">
+        <div class="qtext"><b>${q.n}.</b> ${q.q}</div>
+        ${opts(q, 'R', q.n)}
+        <div class="exp" id="eR${q.n}"><b>Jawaban: ${String.fromCharCode(65+q.a)}.</b> ${q.e}</div>
+      </div>`).join('')}
+    </div>`).join('');
+}
+
+/* ---------- audio ---------- */
+function highlight(t){
+  let cur = null;
+  for (const n in T.questions){ if (T.questions[n] <= t + 0.2) cur = n; else break; }
+  if (cur === liveQ) return;
+  if (liveQ){ const p = el('qL'+liveQ); if (p) p.classList.remove('live'); }
+  liveQ = cur;
+  if (liveQ){ const p = el('qL'+liveQ); if (p){ p.classList.add('live'); } }
+}
+function audioDur(){ return isFinite(AUDIO.duration) && AUDIO.duration > 0 ? AUDIO.duration : (T.duration || 0); }
+AUDIO.addEventListener('loadedmetadata', () => {
+  el('audioInfo').textContent = 'Audio siap: ' + mmss(audioDur()) + ' — soal dibacakan sekali jalan.';
+});
+AUDIO.addEventListener('timeupdate', () => {
+  if (AUDIO.currentTime > maxT) maxT = AUDIO.currentTime;
+  el('audioPos').textContent = mmss(AUDIO.currentTime);
+  el('audioBar').style.width = (100 * AUDIO.currentTime / audioDur()) + '%';
+  highlight(AUDIO.currentTime);
+});
+AUDIO.addEventListener('seeking', () => {
+  if (audioStarted && AUDIO.currentTime > maxT + 0.4) AUDIO.currentTime = maxT;
+});
+AUDIO.addEventListener('error', () => {
+  if (!/\.ogg$/.test(AUDIO.src)) { AUDIO.src = 'listening-full-140.ogg'; AUDIO.load(); }
+});
+AUDIO.addEventListener('ended', () => {
+  el('playBtn').textContent = 'Audio selesai';
+});
+
+el('playBtn').onclick = () => {
+  try { AUDIO.currentTime = 0; } catch(e){}
+  AUDIO.play();
+  audioStarted = true;
+  el('playBtn').disabled = true;
+  el('playBtn').textContent = 'Audio sedang diputar…';
+  if (!timers.L) startTimer('L', 't1', 35, () => { AUDIO.pause(); });
+};
+
+/* ---------- flow ---------- */
+el('startBtn').onclick = () => {
+  started = true;
+  el('intro').style.display = 'none';
+  el('step1').classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+};
+
+el('toS2').onclick = () => {
+  AUDIO.pause();
+  el('step1').classList.remove('active');
+  el('step2').classList.add('active');
+  startTimer('S', 't2', 25);
+  window.scrollTo({top:0, behavior:'smooth'});
+};
+
+el('toS3').onclick = () => {
+  el('step2').classList.remove('active');
+  el('step3').classList.add('active');
+  startTimer('R', 't3', 55);
+  window.scrollTo({top:0, behavior:'smooth'});
+};
+
+/* ---------- scoring ---------- */
+function collect(){
+  document.querySelectorAll('input[type=radio]:checked').forEach(r => {
+    const name = r.name, val = +r.value, sect = name[0], num = +name.slice(1);
+    answers[sect][num] = val;
+  });
+}
+
+function scoreSection(arr, map, key){
+  let c = 0;
+  arr.forEach(it => {
+    const picked = map[it.n];
+    const exp = el('e' + key + it.n);
+    if (exp) exp.style.display = 'block';
+    document.querySelectorAll(`input[name="${key}${it.n}"]`).forEach(inp => {
+      const lab = inp.closest('label');
+      if (+inp.value === it.a) lab.classList.add('correct');
+      if (picked !== undefined && +inp.value === picked && picked !== it.a) lab.classList.add('wrong');
+    });
+    if (picked === it.a) c++;
+  });
+  return c;
+}
+
+el('finish').onclick = () => {
+  collect();
+  const cL = scoreSection(D.listening, answers.L, 'L');
+  const cS = scoreSection(D.structure, answers.S, 'S');
+  const cR = scoreSection(D.reading.flatMap(p => p.questions), answers.R, 'R');
+  const scaled = (c, n) => Math.round(31 + 37 * (c / n));
+  const sL = scaled(cL, 50), sS = scaled(cS, 40), sR = scaled(cR, 50);
+  const total = Math.min(677, Math.round((sL + sS + sR) * 10 / 3));
+  const answered = Object.keys(answers.L).length + Object.keys(answers.S).length + Object.keys(answers.R).length;
+
+  let verdict;
+  if (total >= 500) verdict = `<p><b style="color:#0b6b5c">Di atas 500 — aman.</b> Pertahankan ritme; sekarang latih kecepatan, bukan cuma ketepatan.</p>`;
+  else if (total >= 450) verdict = `<p><b style="color:#0b6b5c">Lewat target 450.</b> Masih di bawah zona aman 480–500; tambah latihan di section terlemah.</p>`;
+  else verdict = `<p><b style="color:#b3261e">Belum sampai 450.</b> Kejar section dengan skor terendah dulu — di ITP, Structure paling cepat naik.</p>`;
+
+  const weakest = [['Listening', sL], ['Structure', sS], ['Reading', sR]].sort((a,b)=>a[1]-b[1])[0];
+
+  const res = el('result');
+  res.style.display = 'block';
+  res.innerHTML = `
+    <h2 style="margin-top:0">Hasil</h2>
+    <div class="score">${total} <span class="small">estimasi ITP (310–677)</span></div>
+    <div class="bar"><i style="width:${Math.min(100, total/677*100)}%"></i></div>
+    <p class="small">Benar ${cL+cS+cR}/140 (${Math.round(100*(cL+cS+cR)/140)}%) · terjawab ${answered}/140</p>
+    <p class="small">Listening ${cL}/50 (skala ${sL}) · Structure ${cS}/40 (skala ${sS}) · Reading ${cR}/50 (skala ${sR})</p>
+    <p class="small">Section terlemah: <b>${weakest[0]}</b>.</p>
+    ${verdict}
+    <p class="small">Jawaban benar dan pembahasan sudah ditandai di tiap soal (hijau benar, merah pilihan lo yang salah).
+    Konversi resmi ETS pakai tabel, jadi anggap angka ini ±30.</p>`;
+  el('finish').disabled = true;
+  ['L','S','R'].forEach(k => clearInterval(timers[k]));
+  res.scrollIntoView({behavior:'smooth'});
+};
+
+/* ---------- init ---------- */
+renderListening();
+renderStructure();
+renderReading();
+el('audioInfo').textContent = 'Audio listening: ' + mmss(T.duration || 0) + ' menit.';
+</script>
+</body>
+</html>
