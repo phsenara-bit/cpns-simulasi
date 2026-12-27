@@ -17,6 +17,7 @@ h3{font-size:16px;margin:18px 0 6px}
 .pill{display:inline-block;background:#eaf4f1;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
 button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:#fff;padding:9px 14px}
 button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media(max-width:520px){h1{font-size:20px}button.primary{width:100%;padding:14px 18px;font-size:17px}}
 button:disabled{opacity:.55;cursor:default}
 .q{padding:12px 0;border-bottom:1px solid var(--line)}
 .q:last-child{border-bottom:none}
@@ -53,7 +54,7 @@ audio{width:100%;margin-top:8px}
     <h2>Section 1 — Listening Comprehension <span class="small">(13 soal · ±15 menit)</span></h2>
     <div class="card">
       <p class="small">Putar audio ini sekali. Setelah audio selesai, jawab 13 soal di bawahnya.</p>
-      <audio id="audio" controls preload="none" src="listening-full.ogg"></audio>
+      <audio id="audio" controls preload="metadata" src="listening-full.ogg"></audio>
       <p class="small" style="margin-top:8px">Sisa waktu: <span class="timer" id="t1">15:00</span></p>
     </div>
     <div class="card" id="sec1"></div>
